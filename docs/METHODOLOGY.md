@@ -7,7 +7,7 @@ BasinWatch maps riverine flood hazard zones across four major flood-prone basins
 1. **Topography (DEM)**: Copernicus DEM 90m elevation values fetched via the Open-Meteo Elevation API (`https://api.open-meteo.com/v1/elevation`).
 2. **River Discharge**: Global Flood Awareness System (GloFAS) modeled discharge (`m³/s`) via the Open-Meteo Flood API (`https://flood-api.open-meteo.com/v1/flood`).
 3. **Precipitation & Forecast**: 14-day historical + 7-day forecast precipitation totals via the Open-Meteo Forecast API (`https://api.open-meteo.com/v1/forecast`).
-4. **Basemap Tiles**: CartoDB Positron (light cartographic), Esri World Imagery (satellite), and OpenTopoMap (topographic contours).
+4. **Basemap Tiles**: Esri World Light Gray Canvas (cartographic light with reference labels), Esri World Imagery (satellite), and Esri World Topographic Map — all keyless public tile services.
 
 ## Flood Inundation Model (HAND-Proxy Thresholding)
 Each study basin is discretized into a regular latitude/longitude grid in **EPSG:4326 (WGS 84)**:

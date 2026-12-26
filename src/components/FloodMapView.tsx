@@ -41,12 +41,16 @@ interface FloodMapViewProps {
   onLog: (level: LogLevel, stage: string, message: string) => void;
 }
 
-const BASEMAP_TILES: Record<BasemapId, { label: string; url: string; attribution: string; maxZoom: number }> = {
+const BASEMAP_TILES: Record<
+  BasemapId,
+  { label: string; url: string; refUrl?: string; attribution: string; maxZoom: number }
+> = {
   light: {
     label: 'Light Map',
-    url: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png',
-    attribution: '&copy; OpenStreetMap &copy; CARTO',
-    maxZoom: 19,
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',
+    refUrl: 'https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ',
+    maxZoom: 16,
   },
   satellite: {
     label: 'Satellite',
@@ -56,9 +60,9 @@ const BASEMAP_TILES: Record<BasemapId, { label: string; url: string; attribution
   },
   topo: {
     label: 'Topographic',
-    url: 'https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png',
-    attribution: '&copy; OpenStreetMap &copy; OpenTopoMap',
-    maxZoom: 17,
+    url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}',
+    attribution: 'Tiles &copy; Esri World Topographic Map',
+    maxZoom: 18,
   },
 };
 
@@ -83,7 +87,7 @@ export function FloodMapView({
 }: FloodMapViewProps) {
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
-  const tileLayerRef = useRef<L.TileLayer | null>(null);
+  const tileLayerRef = useRef<L.LayerGroup | null>(null);
   const floodLayerRef = useRef<L.LayerGroup | null>(null);
   const riverLayerRef = useRef<L.LayerGroup | null>(null);
   const stationLayerRef = useRef<L.LayerGroup | null>(null);
@@ -125,10 +129,18 @@ export function FloodMapView({
 
     L.control.scale({ position: 'bottomleft', metric: true, imperial: false }).addTo(map);
 
-    tileLayerRef.current = L.tileLayer(BASEMAP_TILES.light.url, {
+    const baseGroup = L.layerGroup().addTo(map);
+    L.tileLayer(BASEMAP_TILES.light.url, {
       attribution: BASEMAP_TILES.light.attribution,
       maxZoom: BASEMAP_TILES.light.maxZoom,
-    }).addTo(map);
+    }).addTo(baseGroup);
+    if (BASEMAP_TILES.light.refUrl) {
+      L.tileLayer(BASEMAP_TILES.light.refUrl, {
+        maxZoom: BASEMAP_TILES.light.maxZoom,
+        pane: 'tilePane',
+      }).addTo(baseGroup);
+    }
+    tileLayerRef.current = baseGroup;
 
     floodLayerRef.current = L.layerGroup().addTo(map);
     riverLayerRef.current = L.layerGroup().addTo(map);
@@ -159,17 +171,20 @@ export function FloodMapView({
 
   // Update basemap tile layer
   useEffect(() => {
-    const map = mapRef.current;
-    if (!map) return;
-    if (tileLayerRef.current) {
-      map.removeLayer(tileLayerRef.current);
-    }
+    const group = tileLayerRef.current;
+    if (!group) return;
+    group.clearLayers();
     const cfg = BASEMAP_TILES[basemap];
-    tileLayerRef.current = L.tileLayer(cfg.url, {
+    L.tileLayer(cfg.url, {
       attribution: cfg.attribution,
       maxZoom: cfg.maxZoom,
-    }).addTo(map);
-    tileLayerRef.current.bringToBack();
+    }).addTo(group);
+    if (cfg.refUrl) {
+      L.tileLayer(cfg.refUrl, {
+        maxZoom: cfg.maxZoom,
+        pane: 'tilePane',
+      }).addTo(group);
+    }
   }, [basemap]);
 
   // Render Flood Inundation GeoJSON Polygons
