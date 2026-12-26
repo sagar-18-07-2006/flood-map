@@ -15,6 +15,7 @@ import {
 import { RefreshCw } from 'lucide-react';
 import type { BasinData, HydrologyPoint, LogLevel } from '../types';
 import { formatNumber } from '../utils/floodMath';
+import { fetchLiveHydrology } from '../utils/apiClient';
 
 interface HydrologyViewProps {
   basins: BasinData[];
@@ -46,9 +47,7 @@ export function HydrologyView({
     setErrorMsg(null);
     onLog('API', 'GLOFAS', `Requesting live Open-Meteo discharge & precipitation for ${selectedBasin.id}`);
     try {
-      const res = await fetch(`/api/live-hydrology/${selectedBasin.id}`);
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
+      const data = await fetchLiveHydrology(selectedBasin);
       onUpdateBasinHydrology(
         selectedBasin.id,
         data.timeseries,

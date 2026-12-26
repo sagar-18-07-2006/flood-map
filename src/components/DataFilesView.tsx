@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Check, Copy, Download, FileCode, FileSpreadsheet, FileText, FolderOpen } from 'lucide-react';
 import type { DataFileRecord, LogLevel } from '../types';
 import { formatBytes, parseCsvRows } from '../utils/floodMath';
+import { downloadProjectFile, loadFilesManifest, loadProjectFileContent } from '../utils/apiClient';
 
 interface DataFilesViewProps {
   onLog: (level: LogLevel, stage: string, message: string) => void;
@@ -20,8 +21,7 @@ export function DataFilesView({ onLog }: DataFilesViewProps) {
 
   useEffect(() => {
     setLoadingList(true);
-    fetch('/api/files')
-      .then((r) => r.json())
+    loadFilesManifest()
       .then((data) => {
         setFiles(data.files || []);
         setTotalBytes(data.totalBytes || 0);
@@ -37,10 +37,9 @@ export function DataFilesView({ onLog }: DataFilesViewProps) {
     if (!selectedPath) return;
     setLoadingContent(true);
     setViewMode('formatted');
-    fetch(`/api/files/content?path=${encodeURIComponent(selectedPath)}`)
-      .then((r) => r.json())
-      .then((data) => {
-        setFileContent(data.content || '');
+    loadProjectFileContent(selectedPath)
+      .then((content) => {
+        setFileContent(content);
       })
       .catch((err) => {
         setFileContent(`Error reading file: ${String(err)}`);
@@ -64,14 +63,13 @@ export function DataFilesView({ onLog }: DataFilesViewProps) {
     return parseCsvRows(fileContent);
   }, [selectedFile, fileContent]);
 
-  const handleDownloadSingle = (file: DataFileRecord) => {
-    const a = document.createElement('a');
-    a.href = `/api/files/download?path=${encodeURIComponent(file.path)}`;
-    a.download = file.filename;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    onLog('EXPORT', 'FILE', `Downloaded ${file.path} (${formatBytes(file.sizeBytes)})`);
+  const handleDownloadSingle = async (file: DataFileRecord) => {
+    try {
+      await downloadProjectFile(file.path, file.filename);
+      onLog('EXPORT', 'FILE', `Downloaded ${file.path} (${formatBytes(file.sizeBytes)})`);
+    } catch (err) {
+      onLog('ERROR', 'FILE', `Failed to download ${file.path}: ${String(err)}`);
+    }
   };
 
   const handleCopyHash = async (hash: string) => {

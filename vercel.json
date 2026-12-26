@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!data/|logs/|docs/|scripts/|assets/|files_manifest\\.json).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

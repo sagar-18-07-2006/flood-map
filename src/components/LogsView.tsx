@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Download, Search, Trash2 } from 'lucide-react';
 import type { LogEntry, LogLevel } from '../types';
 import { formatLogsAsText, triggerTextDownload } from '../utils/floodMath';
+import { loadProjectFileContent } from '../utils/apiClient';
 
 interface LogsViewProps {
   logs: LogEntry[];
@@ -27,9 +28,8 @@ export function LogsView({ logs, onClearLogs, onLog }: LogsViewProps) {
 
   useEffect(() => {
     setLoadingPipeline(true);
-    fetch('/api/files/content?path=logs/processing_pipeline.log')
-      .then((r) => r.json())
-      .then((data) => setPipelineText(data.content || ''))
+    loadProjectFileContent('logs/processing_pipeline.log')
+      .then((content) => setPipelineText(content))
       .catch((err) => setPipelineText(`Unable to load pipeline log: ${String(err)}`))
       .finally(() => setLoadingPipeline(false));
   }, []);

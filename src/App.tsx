@@ -12,6 +12,7 @@ import { FloodMapView } from './components/FloodMapView';
 import { HydrologyView } from './components/HydrologyView';
 import { DataFilesView } from './components/DataFilesView';
 import { LogsView } from './components/LogsView';
+import { loadBasinGeoJson, loadBasinsSummary } from './utils/apiClient';
 
 const NAV_ITEMS: Array<{ id: TabId; label: string }> = [
   { id: 'map', label: 'Flood Map' },
@@ -47,11 +48,7 @@ export default function App() {
   // Load initial bundled basins dataset
   useEffect(() => {
     appendLog('INFO', 'BOOT', 'Initializing BasinWatch flood mapping workspace');
-    fetch('/api/basins')
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json();
-      })
+    loadBasinsSummary()
       .then((data) => {
         const list: BasinData[] = data.basins || [];
         setBasins(list);
@@ -81,11 +78,7 @@ export default function App() {
   useEffect(() => {
     if (!selectedBasinId || basins.length === 0) return;
     setLoadingGeoJson(true);
-    fetch(`/api/geojson/${selectedBasinId}`)
-      .then((res) => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json();
-      })
+    loadBasinGeoJson(selectedBasinId)
       .then((geo: FloodGeoJsonCollection) => {
         setFloodGeoJson(geo);
         appendLog(
