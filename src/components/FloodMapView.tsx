@@ -24,6 +24,7 @@ import {
   computeScenarioMetrics,
   formatNumber,
   HAZARD_COLORS,
+  triggerTextDownload,
   type HazardTier,
 } from '../utils/floodMath';
 
@@ -38,7 +39,6 @@ interface FloodMapViewProps {
   onChangeScenario: (scenario: ScenarioId, stage: number) => void;
   onChangeStage: (stage: number) => void;
   onLog: (level: LogLevel, stage: string, message: string) => void;
-  sessionLogText: string;
 }
 
 const BASEMAP_TILES: Record<BasemapId, { label: string; url: string; attribution: string; maxZoom: number }> = {
@@ -80,7 +80,6 @@ export function FloodMapView({
   onChangeScenario,
   onChangeStage,
   onLog,
-  sessionLogText,
 }: FloodMapViewProps) {
   const mapContainerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<L.Map | null>(null);
@@ -395,56 +394,20 @@ export function FloodMapView({
     e.target.value = '';
   };
 
-  const handleExportScenarioZip = async () => {
+  const handleExportScenarioGeoJson = () => {
     if (!floodGeoJson) return;
     setExporting(true);
     try {
       const computedGeoJson = buildComputedScenarioGeoJson(floodGeoJson, stageRiseM, scenario);
-      const summaryCsv = [
-        'metric,value,unit',
-        `basin_id,${selectedBasin.id},id`,
-        `scenario,${scenario},return_period`,
-        `stage_rise,${stageRiseM.toFixed(1)},m`,
-        `inundated_area,${metrics.inundatedAreaKm2.toFixed(2)},km2`,
-        `study_area,${metrics.totalAreaKm2.toFixed(2)},km2`,
-        `percent_inundated,${metrics.percentInundated.toFixed(1)},%`,
-        `peak_depth,${metrics.peakDepthM.toFixed(2)},m`,
-        `mean_flood_depth,${metrics.meanFloodDepthM.toFixed(2)},m`,
-        `flooded_cells,${metrics.floodedCells},cells`,
-        `exposed_population,${metrics.exposedPopulation},people`,
-        `latest_discharge,${selectedBasin.stats.latestDischargeM3s},m3/s`,
-      ].join('\n') + '\n';
-
-      const res = await fetch('/api/export-scenario-zip', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          basinId: selectedBasin.id,
-          stageRiseM,
-          scenarioName: `${scenario}_${stageRiseM.toFixed(1)}m`,
-          floodGeoJson: computedGeoJson,
-          summaryCsv,
-          sessionLog: sessionLogText,
-        }),
-      });
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const blob = await res.blob();
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `BasinWatch_${selectedBasin.id}_${scenario}_${stageRiseM.toFixed(1)}m.zip`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
-
+      const filename = `BasinWatch_${selectedBasin.id}_${scenario}_${stageRiseM.toFixed(1)}m.geojson`;
+      triggerTextDownload(filename, JSON.stringify(computedGeoJson, null, 2), 'application/geo+json;charset=utf-8');
       onLog(
         'EXPORT',
-        'ZIP',
-        `Exported scenario ZIP (${selectedBasin.id}, ${scenario}, +${stageRiseM.toFixed(1)}m, ${metrics.inundatedAreaKm2} km² inundated)`
+        'GEOJSON',
+        `Exported scenario GeoJSON (${filename}, ${metrics.inundatedAreaKm2} km² inundated)`
       );
     } catch (err) {
-      onLog('ERROR', 'EXPORT', `Scenario ZIP export failed: ${String(err)}`);
+      onLog('ERROR', 'EXPORT', `Scenario GeoJSON export failed: ${String(err)}`);
     } finally {
       setExporting(false);
     }
@@ -649,11 +612,11 @@ export function FloodMapView({
             <button
               type="button"
               disabled={exporting || !floodGeoJson}
-              onClick={handleExportScenarioZip}
+              onClick={handleExportScenarioGeoJson}
               className="w-full flex items-center justify-center gap-2 px-4 py-2 text-xs font-medium text-white bg-slate-900 hover:bg-slate-800 disabled:opacity-50 rounded-md transition-colors cursor-pointer"
             >
               <Download className="w-3.5 h-3.5" />
-              <span>{exporting ? 'Packaging Scenario...' : 'Export Scenario Bundle'}</span>
+              <span>{exporting ? 'Exporting...' : 'Export Scenario GeoJSON'}</span>
             </button>
           </div>
         </aside>

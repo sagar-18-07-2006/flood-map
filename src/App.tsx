@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Download } from 'lucide-react';
 import type {
   BasinData,
   FloodGeoJsonCollection,
@@ -13,7 +12,6 @@ import { FloodMapView } from './components/FloodMapView';
 import { HydrologyView } from './components/HydrologyView';
 import { DataFilesView } from './components/DataFilesView';
 import { LogsView } from './components/LogsView';
-import { formatLogsAsText } from './utils/floodMath';
 
 const NAV_ITEMS: Array<{ id: TabId; label: string }> = [
   { id: 'map', label: 'Flood Map' },
@@ -32,7 +30,6 @@ export default function App() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [scenario, setScenario] = useState<ScenarioId>('100yr');
   const [stageRiseM, setStageRiseM] = useState<number>(3.8);
-  const [downloadingZip, setDownloadingZip] = useState(false);
   const [logs, setLogs] = useState<LogEntry[]>([]);
   const stageLogTimer = useRef<number | null>(null);
 
@@ -164,36 +161,11 @@ export default function App() {
     );
   };
 
-  const handleDownloadFullZip = async () => {
-    setDownloadingZip(true);
-    try {
-      const res = await fetch('/api/download-zip');
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const blob = await res.blob();
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'BasinWatch-Flood-Mapping-Data.zip';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
-      appendLog('EXPORT', 'ZIP', 'Downloaded full BasinWatch-Flood-Mapping-Data.zip archive (data, logs, docs, scripts)');
-    } catch (err) {
-      appendLog('ERROR', 'ZIP', `ZIP archive download failed: ${String(err)}`);
-    } finally {
-      setDownloadingZip(false);
-    }
-  };
-
-  const sessionLogText = useMemo(() => formatLogsAsText(logs), [logs]);
-
   return (
     <div className="min-h-screen bg-[#F8FAFC] text-[#0F172A] flex flex-col">
-      {/* Strict 3-Zone Top Bar Contract */}
+      {/* Clean top navigation bar */}
       <header className="sticky top-0 z-50 bg-white border-b border-slate-200">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-8">
-          {/* Zone 1: Single-element wordmark */}
           <button
             type="button"
             onClick={() => setActiveTab('map')}
@@ -202,7 +174,6 @@ export default function App() {
             BasinWatch
           </button>
 
-          {/* Zone 2: 4 clean single-line navigation links */}
           <nav className="hidden md:flex items-center gap-6 h-full">
             {NAV_ITEMS.map((item) => {
               const active = activeTab === item.id;
@@ -226,17 +197,6 @@ export default function App() {
               );
             })}
           </nav>
-
-          {/* Zone 3: 1 primary action */}
-          <button
-            type="button"
-            onClick={handleDownloadFullZip}
-            disabled={downloadingZip}
-            className="inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-slate-900 hover:bg-slate-800 disabled:opacity-60 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <Download className="w-3.5 h-3.5" />
-            <span>{downloadingZip ? 'Preparing...' : 'Download ZIP'}</span>
-          </button>
         </div>
 
         {/* Mobile navigation row */}
@@ -281,7 +241,6 @@ export default function App() {
             onChangeScenario={handleChangeScenario}
             onChangeStage={handleChangeStage}
             onLog={appendLog}
-            sessionLogText={sessionLogText}
           />
         ) : activeTab === 'hydrology' ? (
           <HydrologyView
@@ -292,7 +251,7 @@ export default function App() {
             onLog={appendLog}
           />
         ) : activeTab === 'files' ? (
-          <DataFilesView onDownloadZip={handleDownloadFullZip} onLog={appendLog} />
+          <DataFilesView onLog={appendLog} />
         ) : (
           <LogsView
             logs={logs}

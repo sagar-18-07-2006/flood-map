@@ -3,7 +3,6 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import http from 'node:http';
-import JSZip from 'jszip';
 import { fileURLToPath } from 'node:url';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -36,7 +35,7 @@ const FILE_DESCRIPTIONS: Record<string, string> = {
   'data/river_networks.geojson': '4 river centerline LineString geometries (Yamuna, Brahmaputra, Buffalo Bayou, Danube) in EPSG:4326.',
   'logs/processing_pipeline.log': 'Complete timestamped pipeline execution log covering API requests, DEM stats, flood model runs, and SHA-256 checks.',
   'docs/METHODOLOGY.md': 'Scientific explanation of the Copernicus DEM, GloFAS discharge snapping, and HAND-proxy flood depth equations.',
-  'docs/README_DEMO.md': 'Step-by-step setup and presentation demo guide included inside the downloadable ZIP archive.',
+  'docs/README_DEMO.md': 'Step-by-step setup and presentation demo guide for running BasinWatch.',
   'scripts/build-datasets.mjs': 'Reproducible Node.js ingestion script that queries live Open-Meteo APIs and rebuilds every dataset and log file.',
 };
 
@@ -229,73 +228,6 @@ async function createServer() {
     res.sendFile(resolved.fullPath);
   });
 
-  app.get('/api/download-zip', async (_req: Request, res: Response) => {
-    try {
-      const zip = new JSZip();
-      const files = listProjectFiles();
-      for (const f of files) {
-        const fullPath = path.resolve(ROOT, f.path);
-        zip.file(f.path, fs.readFileSync(fullPath));
-      }
-      const buffer = await zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE', compressionOptions: { level: 6 } });
-      res.setHeader('Content-Type', 'application/zip');
-      res.setHeader('Content-Disposition', 'attachment; filename="BasinWatch-Flood-Mapping-Data.zip"');
-      res.send(buffer);
-    } catch (err) {
-      res.status(500).json({ error: 'Failed to generate ZIP archive', detail: String(err) });
-    }
-  });
-
-  app.post('/api/export-scenario-zip', async (req: Request, res: Response) => {
-    try {
-      const { basinId, stageRiseM, scenarioName, floodGeoJson, summaryCsv, sessionLog } = req.body ?? {};
-      if (!basinId || !ALLOWED_BASINS.has(String(basinId))) {
-        res.status(400).json({ error: 'Invalid basinId' });
-        return;
-      }
-      const zip = new JSZip();
-      const safeName = String(scenarioName || 'custom').replace(/[^a-zA-Z0-9_-]/g, '_');
-
-      if (floodGeoJson) {
-        zip.file(`scenario/${basinId}_${safeName}_flood_map.geojson`, JSON.stringify(floodGeoJson, null, 2));
-      }
-      if (typeof summaryCsv === 'string') {
-        zip.file(`scenario/${basinId}_${safeName}_exposure_summary.csv`, summaryCsv);
-      }
-      if (typeof sessionLog === 'string') {
-        zip.file('logs/demo_session.log', sessionLog);
-      }
-
-      // Include all core dataset files and pipeline logs so the export is self-contained
-      for (const f of listProjectFiles()) {
-        const fullPath = path.resolve(ROOT, f.path);
-        zip.file(f.path, fs.readFileSync(fullPath));
-      }
-
-      zip.file(
-        'scenario/scenario_metadata.json',
-        JSON.stringify(
-          {
-            exportedAt: new Date().toISOString(),
-            basinId,
-            scenarioName: safeName,
-            stageRiseM: Number(stageRiseM ?? 0),
-            crs: 'EPSG:4326',
-          },
-          null,
-          2
-        )
-      );
-
-      const buffer = await zip.generateAsync({ type: 'nodebuffer', compression: 'DEFLATE', compressionOptions: { level: 6 } });
-      res.setHeader('Content-Type', 'application/zip');
-      res.setHeader('Content-Disposition', `attachment; filename="BasinWatch_${basinId}_${safeName}.zip"`);
-      res.send(buffer);
-    } catch (err) {
-      res.status(500).json({ error: 'Failed to export scenario ZIP', detail: String(err) });
-    }
-  });
-
   app.get('/api/live-hydrology/:basinId', async (req: Request, res: Response) => {
     const basinId = String(req.params.basinId);
     if (!ALLOWED_BASINS.has(basinId)) {
@@ -360,15 +292,78 @@ async function createServer() {
   });
 
   const httpServer = http.createServer(app);
-  const disableHmr = process.env.DISABLE_HMR === 'true';
+  const envDisableHmr =
+    process.env.DISABLE_HMR === 'true' || Boolean(process.env.K_SERVICE);
+
+  const VITE_CLIENT_NO_WS_SHIM = `
+const sheetsMap = new Map();
+export function updateStyle(id, content) {
+  let style = sheetsMap.get(id);
+  if (!style) {
+    style = document.createElement('style');
+    style.setAttribute('type', 'text/css');
+    style.setAttribute('data-vite-dev-id', id);
+    style.textContent = content;
+    document.head.appendChild(style);
+  } else {
+    style.textContent = content;
+  }
+  sheetsMap.set(id, style);
+}
+export function removeStyle(id) {
+  const style = sheetsMap.get(id);
+  if (style) {
+    document.head.removeChild(style);
+    sheetsMap.delete(id);
+  }
+}
+export function createHotContext() {
+  const noop = () => {};
+  return {
+    data: {},
+    accept: noop,
+    acceptExports: noop,
+    dispose: noop,
+    prune: noop,
+    invalidate: noop,
+    decline: noop,
+    on: noop,
+    off: noop,
+    send: noop,
+  };
+}
+export function injectQuery(url, queryToInject) {
+  if (!url) return url;
+  if (url[0] !== '.' && url[0] !== '/') return url;
+  const parts = url.split('?');
+  return parts[0] + '?' + queryToInject + (parts[1] ? '&' + parts[1] : '');
+}
+export class ErrorOverlay {}
+`;
 
   if (process.env.NODE_ENV !== 'production') {
+    app.get('/@vite/client', (req: Request, res: Response, next) => {
+      const originHint = [
+        req.headers['x-forwarded-host'],
+        req.headers.host,
+        req.headers.referer,
+      ]
+        .filter(Boolean)
+        .join(' ');
+      const isCloudRunPreview = originHint.includes('.run.app') || envDisableHmr;
+      if (isCloudRunPreview) {
+        res.type('application/javascript; charset=utf-8').send(VITE_CLIENT_NO_WS_SHIM);
+        return;
+      }
+      next();
+    });
+
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
-        hmr: disableHmr ? false : { server: httpServer },
-        ws: disableHmr ? false : undefined,
+        hmr: envDisableHmr ? false : { server: httpServer },
+        ws: envDisableHmr ? false : undefined,
       },
       appType: 'spa',
     });

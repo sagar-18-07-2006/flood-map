@@ -4,11 +4,10 @@ import type { DataFileRecord, LogLevel } from '../types';
 import { formatBytes, parseCsvRows } from '../utils/floodMath';
 
 interface DataFilesViewProps {
-  onDownloadZip: () => void;
   onLog: (level: LogLevel, stage: string, message: string) => void;
 }
 
-export function DataFilesView({ onDownloadZip, onLog }: DataFilesViewProps) {
+export function DataFilesView({ onLog }: DataFilesViewProps) {
   const [files, setFiles] = useState<DataFileRecord[]>([]);
   const [totalBytes, setTotalBytes] = useState(0);
   const [loadingList, setLoadingList] = useState(true);
@@ -96,22 +95,11 @@ export function DataFilesView({ onDownloadZip, onLog }: DataFilesViewProps) {
   return (
     <div className="flex flex-col gap-5">
       {/* Top Summary Strip */}
-      <div className="bg-white border border-slate-200 rounded-lg p-4 flex flex-col md:flex-row md:items-center justify-between gap-4">
-        <div>
-          <h1 className="text-base font-semibold text-slate-900">Project Data Files & Archive</h1>
-          <p className="text-xs text-slate-500 mt-0.5 font-mono tabular-nums">
-            {files.length} verified files · {formatBytes(totalBytes)} uncompressed · CRS EPSG:4326 · SHA-256 checksummed
-          </p>
-        </div>
-
-        <button
-          type="button"
-          onClick={onDownloadZip}
-          className="inline-flex items-center justify-center gap-2 px-4 py-2 text-xs font-medium text-white bg-slate-900 hover:bg-slate-800 rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-        >
-          <Download className="w-3.5 h-3.5" />
-          <span>Download All Files (.ZIP)</span>
-        </button>
+      <div className="bg-white border border-slate-200 rounded-lg p-4">
+        <h1 className="text-base font-semibold text-slate-900">Project Data Files</h1>
+        <p className="text-xs text-slate-500 mt-0.5 font-mono tabular-nums">
+          {files.length} verified files · {formatBytes(totalBytes)} uncompressed · CRS EPSG:4326 · SHA-256 checksummed
+        </p>
       </div>
 
       {/* Main File Browser + Viewer */}
