@@ -35,6 +35,11 @@ export function DataFilesView({ onLog }: DataFilesViewProps) {
 
   useEffect(() => {
     if (!selectedPath) return;
+    if (selectedPath.toLowerCase().endsWith('.pptx')) {
+      setFileContent('');
+      setLoadingContent(false);
+      return;
+    }
     setLoadingContent(true);
     setViewMode('formatted');
     loadProjectFileContent(selectedPath)
@@ -237,7 +242,25 @@ export function DataFilesView({ onLog }: DataFilesViewProps) {
 
               {/* Preview Body */}
               <div className="flex-1 overflow-auto max-h-[540px] bg-slate-50/60">
-                {loadingContent ? (
+                {selectedFile.format === 'PPTX' ? (
+                  <div className="p-10 flex flex-col items-center justify-center text-center gap-3">
+                    <FileText className="w-8 h-8 text-sky-600" />
+                    <div className="text-sm font-semibold text-slate-900">
+                      PowerPoint Presentation Deck (9 Slides, Widescreen 16:9)
+                    </div>
+                    <p className="text-xs text-slate-500 max-w-md leading-relaxed">
+                      Includes real Copernicus DEM &amp; GloFAS charts, methodology equations, study basin comparison tables, pipeline log excerpt, and a blank square box reserved at the bottom-right corner of every slide.
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => handleDownloadSingle(selectedFile)}
+                      className="mt-2 inline-flex items-center gap-2 px-4 py-2 text-xs font-medium text-white bg-sky-700 hover:bg-sky-800 rounded-md transition-colors cursor-pointer"
+                    >
+                      <Download className="w-3.5 h-3.5" />
+                      <span>Download Presentation (.PPTX)</span>
+                    </button>
+                  </div>
+                ) : loadingContent ? (
                   <div className="p-8 text-xs text-slate-500 text-center">Loading file content...</div>
                 ) : selectedFile.format === 'CSV' && viewMode === 'formatted' && parsedCsv ? (
                   <table className="w-full text-left border-collapse text-xs">

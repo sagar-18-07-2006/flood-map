@@ -55,6 +55,32 @@ export async function loadProjectFileContent(relPath: string): Promise<string> {
 
 export async function downloadProjectFile(relPath: string, filename: string): Promise<void> {
   const safeRel = relPath.replace(/^\/+/, '');
+  const isBinary = filename.endsWith('.pptx');
+  if (isBinary) {
+    let res: Response | null = null;
+    try {
+      const apiRes = await fetch(`/api/files/download?path=${encodeURIComponent(safeRel)}`);
+      if (apiRes.ok) res = apiRes;
+    } catch {
+      // Fall through to static asset
+    }
+    if (!res) {
+      const staticRes = await fetch(`/${safeRel}`);
+      if (!staticRes.ok) throw new Error(`HTTP ${staticRes.status}`);
+      res = staticRes;
+    }
+    const blob = await res.blob();
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    return;
+  }
+
   const content = await loadProjectFileContent(safeRel);
   const mime = filename.endsWith('.geojson')
     ? 'application/geo+json;charset=utf-8'

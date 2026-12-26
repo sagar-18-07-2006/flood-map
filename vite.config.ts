@@ -20,8 +20,10 @@ const FILE_DESCRIPTIONS: Record<string, string> = {
   'data/river_networks.geojson': '4 river centerline LineString geometries (Yamuna, Brahmaputra, Buffalo Bayou, Danube) in EPSG:4326.',
   'logs/processing_pipeline.log': 'Complete timestamped pipeline execution log covering API requests, DEM stats, flood model runs, and SHA-256 checks.',
   'docs/METHODOLOGY.md': 'Scientific explanation of the Copernicus DEM, GloFAS discharge snapping, and HAND-proxy flood depth equations.',
+  'docs/BasinWatch_Presentation.pptx': '9-slide widescreen PowerPoint deck presenting BasinWatch with real data charts, logs, and a blank bottom-right square on every slide.',
   'docs/README_DEMO.md': 'Step-by-step setup and presentation demo guide for running BasinWatch.',
   'scripts/build-datasets.mjs': 'Reproducible Node.js ingestion script that queries live Open-Meteo APIs and rebuilds every dataset and log file.',
+  'scripts/build-presentation.mjs': 'Reproducible Node.js script that generates docs/BasinWatch_Presentation.pptx from live project datasets.',
 };
 
 function buildFilesManifest(rootDir: string) {
@@ -58,6 +60,8 @@ function buildFilesManifest(rootDir: string) {
         }
       } else if (filename.endsWith('.csv')) {
         records = Math.max(0, text.trim().split('\n').length - 1);
+      } else if (filename.endsWith('.pptx')) {
+        records = 9;
       } else if (filename.endsWith('.log') || filename.endsWith('.md') || filename.endsWith('.mjs')) {
         records = text.trim().split('\n').length;
       } else if (filename === 'basins_summary.json') {
@@ -83,7 +87,7 @@ function buildFilesManifest(rootDir: string) {
           : folder === 'logs'
           ? 'UTF-8 Log'
           : folder === 'docs'
-          ? 'Markdown'
+          ? filename.endsWith('.pptx') ? 'PowerPoint' : 'Markdown'
           : folder === 'scripts'
           ? 'ESM Script'
           : 'Tabular/JSON';
