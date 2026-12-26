@@ -1,0 +1,1951 @@
+{
+  "generatedAt": "2026-12-26T15:35:11.333Z",
+  "crs": "EPSG:4326",
+  "basins": [
+    {
+      "id": "yamuna-delhi",
+      "name": "Yamuna Floodplain",
+      "region": "Delhi NCR, India",
+      "riverName": "Yamuna River",
+      "country": "India",
+      "center": [
+        28.645,
+        77.258
+      ],
+      "glofasPoint": [
+        28.725,
+        77.178
+      ],
+      "zoom": 12,
+      "bounds": {
+        "minLat": 28.535,
+        "maxLat": 28.745,
+        "minLng": 77.195,
+        "maxLng": 77.335
+      },
+      "datumElevM": 205,
+      "thresholds": {
+        "warningM3s": 1600,
+        "dangerM3s": 2800,
+        "extremeM3s": 4500
+      },
+      "popDensityPerKm2": 11320,
+      "returnStages": {
+        "normal": 0,
+        "25yr": 2.2,
+        "100yr": 3.8,
+        "extreme": 5.4
+      },
+      "stats": {
+        "totalStudyAreaKm2": 319.03,
+        "gridCells": 120,
+        "minElevationM": 195,
+        "maxElevationM": 241,
+        "meanElevationM": 212.4,
+        "inundated100yrKm2": 140.87,
+        "peakDepth100yrM": 3.8,
+        "latestDischargeM3s": 196.7,
+        "peak21dDischargeM3s": 199.91,
+        "totalPrecipitation21dMm": 16.7
+      },
+      "riverPath": [
+        [
+          28.742,
+          77.224
+        ],
+        [
+          28.716,
+          77.231
+        ],
+        [
+          28.705,
+          77.233
+        ],
+        [
+          28.686,
+          77.236
+        ],
+        [
+          28.668,
+          77.248
+        ],
+        [
+          28.654,
+          77.254
+        ],
+        [
+          28.636,
+          77.259
+        ],
+        [
+          28.622,
+          77.26
+        ],
+        [
+          28.606,
+          77.269
+        ],
+        [
+          28.587,
+          77.283
+        ],
+        [
+          28.567,
+          77.298
+        ],
+        [
+          28.545,
+          77.313
+        ],
+        [
+          28.532,
+          77.322
+        ]
+      ],
+      "stations": [
+        {
+          "id": "YM-01",
+          "name": "Wazirabad Barrage Gauge",
+          "lat": 28.7155,
+          "lng": 77.2308,
+          "type": "Barrage",
+          "warningLevelM": 207,
+          "dangerLevelM": 208.5,
+          "elevationM": 214
+        },
+        {
+          "id": "YM-02",
+          "name": "Old Railway Bridge (Loha Pul)",
+          "lat": 28.6626,
+          "lng": 77.2494,
+          "type": "Primary Gauge",
+          "warningLevelM": 204.5,
+          "dangerLevelM": 205.33,
+          "elevationM": 205
+        },
+        {
+          "id": "YM-03",
+          "name": "ITO Barrage Station",
+          "lat": 28.6272,
+          "lng": 77.2576,
+          "type": "Regulator",
+          "warningLevelM": 203.2,
+          "dangerLevelM": 204.2,
+          "elevationM": 201
+        },
+        {
+          "id": "YM-04",
+          "name": "Okhla Barrage Outlet",
+          "lat": 28.5446,
+          "lng": 77.3125,
+          "type": "Outflow Gauge",
+          "warningLevelM": 200.4,
+          "dangerLevelM": 201.6,
+          "elevationM": 195
+        }
+      ],
+      "shelters": [
+        {
+          "id": "SH-YM-01",
+          "name": "Civil Lines Relief Camp",
+          "lat": 28.6815,
+          "lng": 77.2185,
+          "capacity": 1800,
+          "category": "Municipal School",
+          "elevationM": 225
+        },
+        {
+          "id": "SH-YM-02",
+          "name": "Geeta Colony Elevated Stadium",
+          "lat": 28.6528,
+          "lng": 77.2745,
+          "capacity": 2500,
+          "category": "Sports Complex",
+          "elevationM": 209
+        },
+        {
+          "id": "SH-YM-03",
+          "name": "Mayur Vihar Phase 1 Community Hall",
+          "lat": 28.6095,
+          "lng": 77.2952,
+          "capacity": 1400,
+          "category": "Community Center",
+          "elevationM": 212
+        },
+        {
+          "id": "SH-YM-04",
+          "name": "Lajpat Nagar High-Ground Shelter",
+          "lat": 28.5672,
+          "lng": 77.2435,
+          "capacity": 2100,
+          "category": "Civic Complex",
+          "elevationM": 217
+        }
+      ],
+      "hypsometricCurve": [
+        {
+          "stageM": 0,
+          "inundatedAreaKm2": 0,
+          "percentBasin": 0,
+          "maxDepthM": 0
+        },
+        {
+          "stageM": 0.5,
+          "inundatedAreaKm2": 37.21,
+          "percentBasin": 11.7,
+          "maxDepthM": 0.5
+        },
+        {
+          "stageM": 1,
+          "inundatedAreaKm2": 61.13,
+          "percentBasin": 19.2,
+          "maxDepthM": 1
+        },
+        {
+          "stageM": 1.5,
+          "inundatedAreaKm2": 82.39,
+          "percentBasin": 25.8,
+          "maxDepthM": 1.5
+        },
+        {
+          "stageM": 2,
+          "inundatedAreaKm2": 98.34,
+          "percentBasin": 30.8,
+          "maxDepthM": 2
+        },
+        {
+          "stageM": 2.5,
+          "inundatedAreaKm2": 119.6,
+          "percentBasin": 37.5,
+          "maxDepthM": 2.5
+        },
+        {
+          "stageM": 3,
+          "inundatedAreaKm2": 130.24,
+          "percentBasin": 40.8,
+          "maxDepthM": 3
+        },
+        {
+          "stageM": 3.5,
+          "inundatedAreaKm2": 135.56,
+          "percentBasin": 42.5,
+          "maxDepthM": 3.5
+        },
+        {
+          "stageM": 4,
+          "inundatedAreaKm2": 143.53,
+          "percentBasin": 45,
+          "maxDepthM": 4
+        },
+        {
+          "stageM": 4.5,
+          "inundatedAreaKm2": 156.82,
+          "percentBasin": 49.2,
+          "maxDepthM": 4.5
+        },
+        {
+          "stageM": 5,
+          "inundatedAreaKm2": 172.78,
+          "percentBasin": 54.2,
+          "maxDepthM": 5
+        },
+        {
+          "stageM": 5.5,
+          "inundatedAreaKm2": 180.75,
+          "percentBasin": 56.7,
+          "maxDepthM": 5.5
+        },
+        {
+          "stageM": 6,
+          "inundatedAreaKm2": 188.73,
+          "percentBasin": 59.2,
+          "maxDepthM": 6
+        }
+      ],
+      "hydrologyTimeseries": [
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-12",
+          "precipitation_mm": 0.4,
+          "rain_prob_pct": 63,
+          "river_discharge_m3s": 123.45,
+          "discharge_mean_m3s": 123.87,
+          "discharge_max_m3s": 127.53,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-13",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 134.52,
+          "discharge_mean_m3s": 134.54,
+          "discharge_max_m3s": 135.14,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-14",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 175.2,
+          "discharge_mean_m3s": 175.2,
+          "discharge_max_m3s": 175.2,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-15",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 199.91,
+          "discharge_mean_m3s": 199.91,
+          "discharge_max_m3s": 199.91,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-16",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 176.42,
+          "discharge_mean_m3s": 176.42,
+          "discharge_max_m3s": 176.42,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-17",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 153.17,
+          "discharge_mean_m3s": 153.17,
+          "discharge_max_m3s": 153.17,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-18",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 131.74,
+          "discharge_mean_m3s": 131.74,
+          "discharge_max_m3s": 131.74,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-19",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 119.78,
+          "discharge_mean_m3s": 119.78,
+          "discharge_max_m3s": 119.78,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-20",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 113.02,
+          "discharge_mean_m3s": 113.02,
+          "discharge_max_m3s": 113.02,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-21",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 109.15,
+          "discharge_mean_m3s": 109.15,
+          "discharge_max_m3s": 109.15,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-22",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 108.65,
+          "discharge_mean_m3s": 108.65,
+          "discharge_max_m3s": 108.65,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-23",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 115.68,
+          "discharge_mean_m3s": 115.68,
+          "discharge_max_m3s": 115.68,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-24",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 3,
+          "river_discharge_m3s": 111.2,
+          "discharge_mean_m3s": 111.2,
+          "discharge_max_m3s": 111.2,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-25",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 4,
+          "river_discharge_m3s": 93.19,
+          "discharge_mean_m3s": 93.19,
+          "discharge_max_m3s": 93.19,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-26",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 83.14,
+          "discharge_mean_m3s": 83.14,
+          "discharge_max_m3s": 83.14,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-27",
+          "precipitation_mm": 15.9,
+          "rain_prob_pct": 96,
+          "river_discharge_m3s": 78.07,
+          "discharge_mean_m3s": 78.2,
+          "discharge_max_m3s": 82.95,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-28",
+          "precipitation_mm": 0.4,
+          "rain_prob_pct": 84,
+          "river_discharge_m3s": 87.31,
+          "discharge_mean_m3s": 99.35,
+          "discharge_max_m3s": 169.61,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-29",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 4,
+          "river_discharge_m3s": 120.06,
+          "discharge_mean_m3s": 113.92,
+          "discharge_max_m3s": 174.79,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-30",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 131.13,
+          "discharge_mean_m3s": 114.86,
+          "discharge_max_m3s": 222.87,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2026-12-31",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 119.5,
+          "discharge_mean_m3s": 167.58,
+          "discharge_max_m3s": 464.59,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "date": "2027-01-01",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 196.7,
+          "discharge_mean_m3s": 165.93,
+          "discharge_max_m3s": 360.41,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        }
+      ],
+      "landCoverExposure": [
+        {
+          "basin_id": "yamuna-delhi",
+          "land_cover": "Dense Urban & Residential",
+          "inundated_km2_100yr": 47.9,
+          "share_pct": 34,
+          "exposed_assets": "Housing clusters, schools, clinics"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "land_cover": "Floodplain Agriculture",
+          "inundated_km2_100yr": 39.44,
+          "share_pct": 28,
+          "exposed_assets": "Seasonal crops, nurseries, irrigation"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "land_cover": "Transport & Rail Corridors",
+          "inundated_km2_100yr": 19.72,
+          "share_pct": 14,
+          "exposed_assets": "Arterial bridges, Ring Road ramps"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "land_cover": "Wetlands & Active Channel",
+          "inundated_km2_100yr": 22.54,
+          "share_pct": 16,
+          "exposed_assets": "Riparian buffer, sandbars"
+        },
+        {
+          "basin_id": "yamuna-delhi",
+          "land_cover": "Industrial & Utility Zones",
+          "inundated_km2_100yr": 11.27,
+          "share_pct": 8,
+          "exposed_assets": "Substations, water treatment plants"
+        }
+      ],
+      "floodGeoJsonFile": "yamuna-delhi_flood_zones.geojson"
+    },
+    {
+      "id": "brahmaputra-guwahati",
+      "name": "Brahmaputra Basin",
+      "region": "Guwahati, Assam, India",
+      "riverName": "Brahmaputra River",
+      "country": "India",
+      "center": [
+        26.188,
+        91.745
+      ],
+      "glofasPoint": [
+        26.228,
+        91.705
+      ],
+      "zoom": 12,
+      "bounds": {
+        "minLat": 26.115,
+        "maxLat": 26.255,
+        "minLng": 91.615,
+        "maxLng": 91.875
+      },
+      "datumElevM": 49,
+      "thresholds": {
+        "warningM3s": 28000,
+        "dangerM3s": 42000,
+        "extremeM3s": 58000
+      },
+      "popDensityPerKm2": 5280,
+      "returnStages": {
+        "normal": 0,
+        "25yr": 2.5,
+        "100yr": 4.4,
+        "extreme": 6
+      },
+      "stats": {
+        "totalStudyAreaKm2": 403.87,
+        "gridCells": 120,
+        "minElevationM": 42,
+        "maxElevationM": 266,
+        "meanElevationM": 73.9,
+        "inundated100yrKm2": 178.36,
+        "peakDepth100yrM": 4.4,
+        "latestDischargeM3s": 2587.21,
+        "peak21dDischargeM3s": 3310.31,
+        "totalPrecipitation21dMm": 6.8
+      },
+      "riverPath": [
+        [
+          26.152,
+          91.622
+        ],
+        [
+          26.166,
+          91.652
+        ],
+        [
+          26.178,
+          91.678
+        ],
+        [
+          26.186,
+          91.712
+        ],
+        [
+          26.192,
+          91.742
+        ],
+        [
+          26.201,
+          91.771
+        ],
+        [
+          26.208,
+          91.805
+        ],
+        [
+          26.215,
+          91.838
+        ],
+        [
+          26.224,
+          91.868
+        ]
+      ],
+      "stations": [
+        {
+          "id": "BP-01",
+          "name": "Saraighat Bridge Gauge",
+          "lat": 26.1778,
+          "lng": 91.6685,
+          "type": "Primary Gauge",
+          "warningLevelM": 48.68,
+          "dangerLevelM": 49.68,
+          "elevationM": 42
+        },
+        {
+          "id": "BP-02",
+          "name": "Kachari Ghat (CWC)",
+          "lat": 26.1912,
+          "lng": 91.7418,
+          "type": "Hydrology Station",
+          "warningLevelM": 49,
+          "dangerLevelM": 50,
+          "elevationM": 44
+        },
+        {
+          "id": "BP-03",
+          "name": "Narengi River Monitor",
+          "lat": 26.2082,
+          "lng": 91.8075,
+          "type": "Bank Gauge",
+          "warningLevelM": 49.8,
+          "dangerLevelM": 51.1,
+          "elevationM": 47
+        }
+      ],
+      "shelters": [
+        {
+          "id": "SH-BP-01",
+          "name": "Cotton University High Block",
+          "lat": 26.1842,
+          "lng": 91.7465,
+          "capacity": 1600,
+          "category": "University Campus",
+          "elevationM": 59
+        },
+        {
+          "id": "SH-BP-02",
+          "name": "Dispur Capital Relief Hall",
+          "lat": 26.1435,
+          "lng": 91.7895,
+          "capacity": 2800,
+          "category": "Government Complex",
+          "elevationM": 57
+        },
+        {
+          "id": "SH-BP-03",
+          "name": "North Guwahati Ridge Shelter",
+          "lat": 26.2135,
+          "lng": 91.7215,
+          "capacity": 1200,
+          "category": "Community Center",
+          "elevationM": 48
+        }
+      ],
+      "hypsometricCurve": [
+        {
+          "stageM": 0,
+          "inundatedAreaKm2": 0,
+          "percentBasin": 0,
+          "maxDepthM": 0
+        },
+        {
+          "stageM": 0.5,
+          "inundatedAreaKm2": 70.67,
+          "percentBasin": 17.5,
+          "maxDepthM": 0.5
+        },
+        {
+          "stageM": 1,
+          "inundatedAreaKm2": 114.42,
+          "percentBasin": 28.3,
+          "maxDepthM": 1
+        },
+        {
+          "stageM": 1.5,
+          "inundatedAreaKm2": 134.61,
+          "percentBasin": 33.3,
+          "maxDepthM": 1.5
+        },
+        {
+          "stageM": 2,
+          "inundatedAreaKm2": 141.34,
+          "percentBasin": 35,
+          "maxDepthM": 2
+        },
+        {
+          "stageM": 2.5,
+          "inundatedAreaKm2": 154.81,
+          "percentBasin": 38.3,
+          "maxDepthM": 2.5
+        },
+        {
+          "stageM": 3,
+          "inundatedAreaKm2": 154.81,
+          "percentBasin": 38.3,
+          "maxDepthM": 3
+        },
+        {
+          "stageM": 3.5,
+          "inundatedAreaKm2": 164.9,
+          "percentBasin": 40.8,
+          "maxDepthM": 3.5
+        },
+        {
+          "stageM": 4,
+          "inundatedAreaKm2": 171.63,
+          "percentBasin": 42.5,
+          "maxDepthM": 4
+        },
+        {
+          "stageM": 4.5,
+          "inundatedAreaKm2": 188.45,
+          "percentBasin": 46.7,
+          "maxDepthM": 4.5
+        },
+        {
+          "stageM": 5,
+          "inundatedAreaKm2": 208.65,
+          "percentBasin": 51.7,
+          "maxDepthM": 5
+        },
+        {
+          "stageM": 5.5,
+          "inundatedAreaKm2": 215.37,
+          "percentBasin": 53.3,
+          "maxDepthM": 5.5
+        },
+        {
+          "stageM": 6,
+          "inundatedAreaKm2": 225.47,
+          "percentBasin": 55.8,
+          "maxDepthM": 6
+        }
+      ],
+      "hydrologyTimeseries": [
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-12",
+          "precipitation_mm": 1.2,
+          "rain_prob_pct": 45,
+          "river_discharge_m3s": 2734.27,
+          "discharge_mean_m3s": 2734.27,
+          "discharge_max_m3s": 2734.27,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-13",
+          "precipitation_mm": 1.3,
+          "rain_prob_pct": 90,
+          "river_discharge_m3s": 2709.19,
+          "discharge_mean_m3s": 2709.19,
+          "discharge_max_m3s": 2709.19,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-14",
+          "precipitation_mm": 3,
+          "rain_prob_pct": 93,
+          "river_discharge_m3s": 2740.57,
+          "discharge_mean_m3s": 2739.35,
+          "discharge_max_m3s": 2759.58,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-15",
+          "precipitation_mm": 0.3,
+          "rain_prob_pct": 35,
+          "river_discharge_m3s": 2785.12,
+          "discharge_mean_m3s": 2789.81,
+          "discharge_max_m3s": 2823.88,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-16",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2778.71,
+          "discharge_mean_m3s": 2778.71,
+          "discharge_max_m3s": 2778.71,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-17",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 10,
+          "river_discharge_m3s": 2889.68,
+          "discharge_mean_m3s": 2889.68,
+          "discharge_max_m3s": 2889.68,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-18",
+          "precipitation_mm": 0.8,
+          "rain_prob_pct": 53,
+          "river_discharge_m3s": 2943.42,
+          "discharge_mean_m3s": 2943.42,
+          "discharge_max_m3s": 2943.42,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-19",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2970.67,
+          "discharge_mean_m3s": 2970.67,
+          "discharge_max_m3s": 2970.67,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-20",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3005.08,
+          "discharge_mean_m3s": 3005.08,
+          "discharge_max_m3s": 3005.08,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-21",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3125.08,
+          "discharge_mean_m3s": 3125.08,
+          "discharge_max_m3s": 3125.08,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-22",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3264.88,
+          "discharge_mean_m3s": 3264.88,
+          "discharge_max_m3s": 3264.88,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-23",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3310.31,
+          "discharge_mean_m3s": 3310.31,
+          "discharge_max_m3s": 3310.31,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-24",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3264.88,
+          "discharge_mean_m3s": 3264.88,
+          "discharge_max_m3s": 3264.88,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-25",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3175.87,
+          "discharge_mean_m3s": 3175.87,
+          "discharge_max_m3s": 3175.87,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-26",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 3075.1,
+          "discharge_mean_m3s": 3075.1,
+          "discharge_max_m3s": 3075.1,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-27",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2970.67,
+          "discharge_mean_m3s": 2970.67,
+          "discharge_max_m3s": 2970.67,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-28",
+          "precipitation_mm": 0.2,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2876.4,
+          "discharge_mean_m3s": 2876.4,
+          "discharge_max_m3s": 2876.4,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-29",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 2,
+          "river_discharge_m3s": 2791.54,
+          "discharge_mean_m3s": 2791.55,
+          "discharge_max_m3s": 2791.54,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-30",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 2,
+          "river_discharge_m3s": 2715.44,
+          "discharge_mean_m3s": 2721.7,
+          "discharge_max_m3s": 2727.98,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2026-12-31",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2647.5,
+          "discharge_mean_m3s": 2651.93,
+          "discharge_max_m3s": 2659.73,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "date": "2027-01-01",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 1,
+          "river_discharge_m3s": 2587.21,
+          "discharge_mean_m3s": 2592.24,
+          "discharge_max_m3s": 2605.15,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        }
+      ],
+      "landCoverExposure": [
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "land_cover": "Wetlands & Active Channel",
+          "inundated_km2_100yr": 57.08,
+          "share_pct": 32,
+          "exposed_assets": "Braided sandbars, riverine islands"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "land_cover": "Floodplain Agriculture",
+          "inundated_km2_100yr": 46.37,
+          "share_pct": 26,
+          "exposed_assets": "Paddy fields, smallholdings"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "land_cover": "Dense Urban & Residential",
+          "inundated_km2_100yr": 39.24,
+          "share_pct": 22,
+          "exposed_assets": "Riverfront neighborhoods, markets"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "land_cover": "Transport & Port Docks",
+          "inundated_km2_100yr": 21.4,
+          "share_pct": 12,
+          "exposed_assets": "Ferry ghats, national highway spurs"
+        },
+        {
+          "basin_id": "brahmaputra-guwahati",
+          "land_cover": "Industrial & Utility Zones",
+          "inundated_km2_100yr": 14.27,
+          "share_pct": 8,
+          "exposed_assets": "Warehouses, fuel depots"
+        }
+      ],
+      "floodGeoJsonFile": "brahmaputra-guwahati_flood_zones.geojson"
+    },
+    {
+      "id": "buffalo-bayou-houston",
+      "name": "Buffalo Bayou",
+      "region": "Houston, Texas, USA",
+      "riverName": "Buffalo Bayou",
+      "country": "United States",
+      "center": [
+        29.758,
+        -95.368
+      ],
+      "glofasPoint": [
+        29.718,
+        -95.288
+      ],
+      "zoom": 12,
+      "bounds": {
+        "minLat": 29.705,
+        "maxLat": 29.815,
+        "minLng": -95.465,
+        "maxLng": -95.275
+      },
+      "datumElevM": 9,
+      "thresholds": {
+        "warningM3s": 140,
+        "dangerM3s": 280,
+        "extremeM3s": 450
+      },
+      "popDensityPerKm2": 3450,
+      "returnStages": {
+        "normal": 0,
+        "25yr": 2,
+        "100yr": 3.6,
+        "extreme": 5.2
+      },
+      "stats": {
+        "totalStudyAreaKm2": 224.33,
+        "gridCells": 120,
+        "minElevationM": 0,
+        "maxElevationM": 33,
+        "meanElevationM": 16,
+        "inundated100yrKm2": 104.69,
+        "peakDepth100yrM": 3.56,
+        "latestDischargeM3s": 0,
+        "peak21dDischargeM3s": 45.77,
+        "totalPrecipitation21dMm": 33.9
+      },
+      "riverPath": [
+        [
+          29.761,
+          -95.462
+        ],
+        [
+          29.762,
+          -95.438
+        ],
+        [
+          29.761,
+          -95.412
+        ],
+        [
+          29.762,
+          -95.388
+        ],
+        [
+          29.763,
+          -95.366
+        ],
+        [
+          29.76,
+          -95.342
+        ],
+        [
+          29.754,
+          -95.318
+        ],
+        [
+          29.744,
+          -95.295
+        ],
+        [
+          29.739,
+          -95.278
+        ]
+      ],
+      "stations": [
+        {
+          "id": "BB-01",
+          "name": "Piney Point Bayou Gauge",
+          "lat": 29.7615,
+          "lng": -95.451,
+          "type": "Upstream Gauge",
+          "warningLevelM": 14.5,
+          "dangerLevelM": 16,
+          "elevationM": 26
+        },
+        {
+          "id": "BB-02",
+          "name": "Shepherd Drive Station",
+          "lat": 29.7618,
+          "lng": -95.4095,
+          "type": "Primary Gauge",
+          "warningLevelM": 10.2,
+          "dangerLevelM": 12.1,
+          "elevationM": 16
+        },
+        {
+          "id": "BB-03",
+          "name": "Milam St Downtown Bridge",
+          "lat": 29.7628,
+          "lng": -95.3662,
+          "type": "Urban Gauge",
+          "warningLevelM": 8.5,
+          "dangerLevelM": 10.5,
+          "elevationM": 10
+        },
+        {
+          "id": "BB-04",
+          "name": "Turning Basin Outflow",
+          "lat": 29.7485,
+          "lng": -95.2965,
+          "type": "Tidal Gauge",
+          "warningLevelM": 4.5,
+          "dangerLevelM": 6.2,
+          "elevationM": 0
+        }
+      ],
+      "shelters": [
+        {
+          "id": "SH-BB-01",
+          "name": "George R. Brown Convention Center",
+          "lat": 29.7521,
+          "lng": -95.3578,
+          "capacity": 4500,
+          "category": "Convention Hall",
+          "elevationM": 20
+        },
+        {
+          "id": "SH-BB-02",
+          "name": "NRG High-Ground Staging",
+          "lat": 29.7135,
+          "lng": -95.4092,
+          "capacity": 3200,
+          "category": "Arena Complex",
+          "elevationM": 20
+        },
+        {
+          "id": "SH-BB-03",
+          "name": "Heights Community Relief Center",
+          "lat": 29.7928,
+          "lng": -95.3982,
+          "capacity": 1500,
+          "category": "Community Center",
+          "elevationM": 21
+        }
+      ],
+      "hypsometricCurve": [
+        {
+          "stageM": 0,
+          "inundatedAreaKm2": 0,
+          "percentBasin": 0,
+          "maxDepthM": 0
+        },
+        {
+          "stageM": 0.5,
+          "inundatedAreaKm2": 35.52,
+          "percentBasin": 15.8,
+          "maxDepthM": 0.46
+        },
+        {
+          "stageM": 1,
+          "inundatedAreaKm2": 56.08,
+          "percentBasin": 25,
+          "maxDepthM": 0.96
+        },
+        {
+          "stageM": 1.5,
+          "inundatedAreaKm2": 72.91,
+          "percentBasin": 32.5,
+          "maxDepthM": 1.46
+        },
+        {
+          "stageM": 2,
+          "inundatedAreaKm2": 80.39,
+          "percentBasin": 35.8,
+          "maxDepthM": 1.96
+        },
+        {
+          "stageM": 2.5,
+          "inundatedAreaKm2": 84.13,
+          "percentBasin": 37.5,
+          "maxDepthM": 2.46
+        },
+        {
+          "stageM": 3,
+          "inundatedAreaKm2": 91.61,
+          "percentBasin": 40.8,
+          "maxDepthM": 2.96
+        },
+        {
+          "stageM": 3.5,
+          "inundatedAreaKm2": 102.82,
+          "percentBasin": 45.8,
+          "maxDepthM": 3.46
+        },
+        {
+          "stageM": 4,
+          "inundatedAreaKm2": 121.52,
+          "percentBasin": 54.2,
+          "maxDepthM": 3.96
+        },
+        {
+          "stageM": 4.5,
+          "inundatedAreaKm2": 136.48,
+          "percentBasin": 60.8,
+          "maxDepthM": 4.46
+        },
+        {
+          "stageM": 5,
+          "inundatedAreaKm2": 153.31,
+          "percentBasin": 68.3,
+          "maxDepthM": 4.96
+        },
+        {
+          "stageM": 5.5,
+          "inundatedAreaKm2": 170.13,
+          "percentBasin": 75.8,
+          "maxDepthM": 5.46
+        },
+        {
+          "stageM": 6,
+          "inundatedAreaKm2": 188.82,
+          "percentBasin": 84.2,
+          "maxDepthM": 5.96
+        }
+      ],
+      "hydrologyTimeseries": [
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-12",
+          "precipitation_mm": 0.1,
+          "rain_prob_pct": 46,
+          "river_discharge_m3s": 1.81,
+          "discharge_mean_m3s": 1.84,
+          "discharge_max_m3s": 2.03,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-13",
+          "precipitation_mm": 18.5,
+          "rain_prob_pct": 68,
+          "river_discharge_m3s": 1.59,
+          "discharge_mean_m3s": 2.66,
+          "discharge_max_m3s": 20.28,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-14",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 67,
+          "river_discharge_m3s": 32.57,
+          "discharge_mean_m3s": 21.2,
+          "discharge_max_m3s": 72.11,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-15",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 20.38,
+          "discharge_mean_m3s": 20.55,
+          "discharge_max_m3s": 34.73,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-16",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 7.41,
+          "discharge_mean_m3s": 7.42,
+          "discharge_max_m3s": 7.43,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-17",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 1.25,
+          "discharge_mean_m3s": 1.25,
+          "discharge_max_m3s": 1.26,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-18",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 1,
+          "river_discharge_m3s": 0.23,
+          "discharge_mean_m3s": 0.23,
+          "discharge_max_m3s": 0.23,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-19",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 0.02,
+          "discharge_mean_m3s": 0.02,
+          "discharge_max_m3s": 0.02,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-20",
+          "precipitation_mm": 5.5,
+          "rain_prob_pct": 72,
+          "river_discharge_m3s": 0,
+          "discharge_mean_m3s": 0,
+          "discharge_max_m3s": 0,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-21",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 54,
+          "river_discharge_m3s": 0.03,
+          "discharge_mean_m3s": 0.01,
+          "discharge_max_m3s": 0.09,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-22",
+          "precipitation_mm": 7.2,
+          "rain_prob_pct": 78,
+          "river_discharge_m3s": 0,
+          "discharge_mean_m3s": 0,
+          "discharge_max_m3s": 0.04,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-23",
+          "precipitation_mm": 0.4,
+          "rain_prob_pct": 64,
+          "river_discharge_m3s": 0.03,
+          "discharge_mean_m3s": 0.8,
+          "discharge_max_m3s": 10.32,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-24",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 1,
+          "river_discharge_m3s": 41.66,
+          "discharge_mean_m3s": 37.42,
+          "discharge_max_m3s": 48.89,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-25",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 45.77,
+          "discharge_mean_m3s": 45.77,
+          "discharge_max_m3s": 45.77,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-26",
+          "precipitation_mm": 2.2,
+          "rain_prob_pct": 5,
+          "river_discharge_m3s": 18.82,
+          "discharge_mean_m3s": 18.85,
+          "discharge_max_m3s": 18.86,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-27",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 4,
+          "river_discharge_m3s": 3.03,
+          "discharge_mean_m3s": 3.02,
+          "discharge_max_m3s": 3.03,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-28",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 1.43,
+          "discharge_mean_m3s": 1.43,
+          "discharge_max_m3s": 1.44,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-29",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 0.53,
+          "discharge_mean_m3s": 0.54,
+          "discharge_max_m3s": 0.56,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-30",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 3,
+          "river_discharge_m3s": 0.1,
+          "discharge_mean_m3s": 0.1,
+          "discharge_max_m3s": 0.12,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2026-12-31",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 4,
+          "river_discharge_m3s": 0,
+          "discharge_mean_m3s": 0,
+          "discharge_max_m3s": 0,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "date": "2027-01-01",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 4,
+          "river_discharge_m3s": 0,
+          "discharge_mean_m3s": 0,
+          "discharge_max_m3s": 0.02,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        }
+      ],
+      "landCoverExposure": [
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "land_cover": "Dense Urban & Residential",
+          "inundated_km2_100yr": 39.78,
+          "share_pct": 38,
+          "exposed_assets": "Suburban subdivisions, mid-rise towers"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "land_cover": "Transport & Highway Network",
+          "inundated_km2_100yr": 23.03,
+          "share_pct": 22,
+          "exposed_assets": "Underpasses, bayou bridges, rail"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "land_cover": "Industrial & Port Facilities",
+          "inundated_km2_100yr": 18.84,
+          "share_pct": 18,
+          "exposed_assets": "Ship channel terminals, logistics"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "land_cover": "Parkland & Detention Basins",
+          "inundated_km2_100yr": 14.66,
+          "share_pct": 14,
+          "exposed_assets": "Bayou greenway, flood parks"
+        },
+        {
+          "basin_id": "buffalo-bayou-houston",
+          "land_cover": "Commercial Districts",
+          "inundated_km2_100yr": 8.38,
+          "share_pct": 8,
+          "exposed_assets": "Retail centers, office basements"
+        }
+      ],
+      "floodGeoJsonFile": "buffalo-bayou-houston_flood_zones.geojson"
+    },
+    {
+      "id": "danube-vienna",
+      "name": "Danube Corridor",
+      "region": "Vienna, Austria",
+      "riverName": "Danube River",
+      "country": "Austria",
+      "center": [
+        48.222,
+        16.408
+      ],
+      "glofasPoint": [
+        48.262,
+        16.328
+      ],
+      "zoom": 12,
+      "bounds": {
+        "minLat": 48.165,
+        "maxLat": 48.285,
+        "minLng": 16.325,
+        "maxLng": 16.495
+      },
+      "datumElevM": 156,
+      "thresholds": {
+        "warningM3s": 4800,
+        "dangerM3s": 6900,
+        "extremeM3s": 10200
+      },
+      "popDensityPerKm2": 4650,
+      "returnStages": {
+        "normal": 0,
+        "25yr": 2.1,
+        "100yr": 3.5,
+        "extreme": 5
+      },
+      "stats": {
+        "totalStudyAreaKm2": 168.04,
+        "gridCells": 120,
+        "minElevationM": 151,
+        "maxElevationM": 457,
+        "meanElevationM": 181.7,
+        "inundated100yrKm2": 93.81,
+        "peakDepth100yrM": 3.5,
+        "latestDischargeM3s": 1673.94,
+        "peak21dDischargeM3s": 2522.48,
+        "totalPrecipitation21dMm": 36.8
+      },
+      "riverPath": [
+        [
+          48.278,
+          16.342
+        ],
+        [
+          48.262,
+          16.365
+        ],
+        [
+          48.248,
+          16.382
+        ],
+        [
+          48.232,
+          16.401
+        ],
+        [
+          48.215,
+          16.422
+        ],
+        [
+          48.198,
+          16.445
+        ],
+        [
+          48.181,
+          16.472
+        ],
+        [
+          48.171,
+          16.492
+        ]
+      ],
+      "stations": [
+        {
+          "id": "DN-01",
+          "name": "Nussdorf Weir Gauge",
+          "lat": 48.2602,
+          "lng": 16.3698,
+          "type": "Weir Control",
+          "warningLevelM": 161.2,
+          "dangerLevelM": 163,
+          "elevationM": 162
+        },
+        {
+          "id": "DN-02",
+          "name": "Reichsbrücke Hydro Station",
+          "lat": 48.2279,
+          "lng": 16.4088,
+          "type": "Primary Gauge",
+          "warningLevelM": 159.4,
+          "dangerLevelM": 161.2,
+          "elevationM": 160
+        },
+        {
+          "id": "DN-03",
+          "name": "Freudenau Lock Monitor",
+          "lat": 48.1778,
+          "lng": 16.4808,
+          "type": "Hydro Power",
+          "warningLevelM": 156.8,
+          "dangerLevelM": 158.6,
+          "elevationM": 158
+        }
+      ],
+      "shelters": [
+        {
+          "id": "SH-DN-01",
+          "name": "Stadthalle Civic Shelter",
+          "lat": 48.2022,
+          "lng": 16.3328,
+          "capacity": 3600,
+          "category": "Arena Complex",
+          "elevationM": 227
+        },
+        {
+          "id": "SH-DN-02",
+          "name": "Austria Center High Terrace",
+          "lat": 48.2351,
+          "lng": 16.4165,
+          "capacity": 2900,
+          "category": "Convention Hall",
+          "elevationM": 172
+        },
+        {
+          "id": "SH-DN-03",
+          "name": "Donaustadt District Hub",
+          "lat": 48.2412,
+          "lng": 16.4585,
+          "capacity": 1800,
+          "category": "Civic Center",
+          "elevationM": 159
+        }
+      ],
+      "hypsometricCurve": [
+        {
+          "stageM": 0,
+          "inundatedAreaKm2": 0,
+          "percentBasin": 0,
+          "maxDepthM": 0
+        },
+        {
+          "stageM": 0.5,
+          "inundatedAreaKm2": 37.81,
+          "percentBasin": 22.5,
+          "maxDepthM": 0.5
+        },
+        {
+          "stageM": 1,
+          "inundatedAreaKm2": 58.82,
+          "percentBasin": 35,
+          "maxDepthM": 1
+        },
+        {
+          "stageM": 1.5,
+          "inundatedAreaKm2": 74.21,
+          "percentBasin": 44.2,
+          "maxDepthM": 1.5
+        },
+        {
+          "stageM": 2,
+          "inundatedAreaKm2": 85.41,
+          "percentBasin": 50.8,
+          "maxDepthM": 2
+        },
+        {
+          "stageM": 2.5,
+          "inundatedAreaKm2": 85.41,
+          "percentBasin": 50.8,
+          "maxDepthM": 2.5
+        },
+        {
+          "stageM": 3,
+          "inundatedAreaKm2": 89.61,
+          "percentBasin": 53.3,
+          "maxDepthM": 3
+        },
+        {
+          "stageM": 3.5,
+          "inundatedAreaKm2": 93.81,
+          "percentBasin": 55.8,
+          "maxDepthM": 3.5
+        },
+        {
+          "stageM": 4,
+          "inundatedAreaKm2": 98.01,
+          "percentBasin": 58.3,
+          "maxDepthM": 4
+        },
+        {
+          "stageM": 4.5,
+          "inundatedAreaKm2": 102.21,
+          "percentBasin": 60.8,
+          "maxDepthM": 4.5
+        },
+        {
+          "stageM": 5,
+          "inundatedAreaKm2": 102.21,
+          "percentBasin": 60.8,
+          "maxDepthM": 5
+        },
+        {
+          "stageM": 5.5,
+          "inundatedAreaKm2": 105.01,
+          "percentBasin": 62.5,
+          "maxDepthM": 5.5
+        },
+        {
+          "stageM": 6,
+          "inundatedAreaKm2": 107.81,
+          "percentBasin": 64.2,
+          "maxDepthM": 6
+        }
+      ],
+      "hydrologyTimeseries": [
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-12",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 13,
+          "river_discharge_m3s": 1344.86,
+          "discharge_mean_m3s": 1282.39,
+          "discharge_max_m3s": 1344.86,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-13",
+          "precipitation_mm": 0.7,
+          "rain_prob_pct": 100,
+          "river_discharge_m3s": 1760.98,
+          "discharge_mean_m3s": 1758.59,
+          "discharge_max_m3s": 1765.04,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-14",
+          "precipitation_mm": 13.8,
+          "rain_prob_pct": 100,
+          "river_discharge_m3s": 1835.54,
+          "discharge_mean_m3s": 1821.85,
+          "discharge_max_m3s": 1839.77,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-15",
+          "precipitation_mm": 5.1,
+          "rain_prob_pct": 100,
+          "river_discharge_m3s": 2161.72,
+          "discharge_mean_m3s": 2095.29,
+          "discharge_max_m3s": 2161.72,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-16",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2258.44,
+          "discharge_mean_m3s": 2244.73,
+          "discharge_max_m3s": 2263.64,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-17",
+          "precipitation_mm": 0.2,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2003.47,
+          "discharge_mean_m3s": 2009.46,
+          "discharge_max_m3s": 2012.72,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-18",
+          "precipitation_mm": 0.2,
+          "rain_prob_pct": 50,
+          "river_discharge_m3s": 1827.1,
+          "discharge_mean_m3s": 1827.1,
+          "discharge_max_m3s": 1827.1,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-19",
+          "precipitation_mm": 0.1,
+          "rain_prob_pct": 28,
+          "river_discharge_m3s": 1677.8,
+          "discharge_mean_m3s": 1680.46,
+          "discharge_max_m3s": 1685.55,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-20",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 80,
+          "river_discharge_m3s": 1444.44,
+          "discharge_mean_m3s": 1444.05,
+          "discharge_max_m3s": 1447.77,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-21",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 50,
+          "river_discharge_m3s": 1293.2,
+          "discharge_mean_m3s": 1293.49,
+          "discharge_max_m3s": 1299.17,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-22",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 3,
+          "river_discharge_m3s": 1206.81,
+          "discharge_mean_m3s": 1207.3,
+          "discharge_max_m3s": 1212.39,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-23",
+          "precipitation_mm": 0.1,
+          "rain_prob_pct": 100,
+          "river_discharge_m3s": 1171.2,
+          "discharge_mean_m3s": 1171.2,
+          "discharge_max_m3s": 1171.2,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-24",
+          "precipitation_mm": 6.4,
+          "rain_prob_pct": 100,
+          "river_discharge_m3s": 1160.45,
+          "discharge_mean_m3s": 1160.66,
+          "discharge_max_m3s": 1163.13,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-25",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 18,
+          "river_discharge_m3s": 1217.99,
+          "discharge_mean_m3s": 1194.82,
+          "discharge_max_m3s": 1240.65,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-26",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 1822.9,
+          "discharge_mean_m3s": 1728.52,
+          "discharge_max_m3s": 1827.1,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-27",
+          "precipitation_mm": 0.08,
+          "rain_prob_pct": 25,
+          "river_discharge_m3s": 2482.13,
+          "discharge_mean_m3s": 2488.99,
+          "discharge_max_m3s": 2510.89,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-28",
+          "precipitation_mm": 2.3,
+          "rain_prob_pct": 90,
+          "river_discharge_m3s": 2522.48,
+          "discharge_mean_m3s": 2528.75,
+          "discharge_max_m3s": 2587.21,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-29",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 18,
+          "river_discharge_m3s": 2248.05,
+          "discharge_mean_m3s": 2240.72,
+          "discharge_max_m3s": 2348.63,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-30",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 0,
+          "river_discharge_m3s": 2088.3,
+          "discharge_mean_m3s": 2055.43,
+          "discharge_max_m3s": 2442.43,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2026-12-31",
+          "precipitation_mm": 7.8,
+          "rain_prob_pct": 58,
+          "river_discharge_m3s": 1882.65,
+          "discharge_mean_m3s": 1824.54,
+          "discharge_max_m3s": 2227.44,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "date": "2027-01-01",
+          "precipitation_mm": 0,
+          "rain_prob_pct": 48,
+          "river_discharge_m3s": 1673.94,
+          "discharge_mean_m3s": 1619.66,
+          "discharge_max_m3s": 1922.09,
+          "data_source": "Open-Meteo GloFAS + Forecast"
+        }
+      ],
+      "landCoverExposure": [
+        {
+          "basin_id": "danube-vienna",
+          "land_cover": "Parkland & Flood Channels",
+          "inundated_km2_100yr": 33.77,
+          "share_pct": 36,
+          "exposed_assets": "Donauinsel overflow bypass, Lobau"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "land_cover": "Dense Urban & Residential",
+          "inundated_km2_100yr": 22.51,
+          "share_pct": 24,
+          "exposed_assets": "Brigittenau & Leopoldstadt blocks"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "land_cover": "Transport & Rail Bridges",
+          "inundated_km2_100yr": 16.89,
+          "share_pct": 18,
+          "exposed_assets": "U-Bahn crossings, highway interchanges"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "land_cover": "Port & Industrial Areas",
+          "inundated_km2_100yr": 13.13,
+          "share_pct": 14,
+          "exposed_assets": "Freudenau docks, logistics depots"
+        },
+        {
+          "basin_id": "danube-vienna",
+          "land_cover": "Agricultural Outskirts",
+          "inundated_km2_100yr": 7.5,
+          "share_pct": 8,
+          "exposed_assets": "Lowland plots east of Lobau"
+        }
+      ],
+      "floodGeoJsonFile": "danube-vienna_flood_zones.geojson"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "type": "FeatureCollection",
+  "name": "river_networks",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "yamuna-delhi",
+        "name": "Yamuna River",
+        "region": "Delhi NCR, India",
+        "datum_elev_m": 205,
+        "latest_discharge_m3s": 196.7
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.224,
+            28.742
+          ],
+          [
+            77.231,
+            28.716
+          ],
+          [
+            77.233,
+            28.705
+          ],
+          [
+            77.236,
+            28.686
+          ],
+          [
+            77.248,
+            28.668
+          ],
+          [
+            77.254,
+            28.654
+          ],
+          [
+            77.259,
+            28.636
+          ],
+          [
+            77.26,
+            28.622
+          ],
+          [
+            77.269,
+            28.606
+          ],
+          [
+            77.283,
+            28.587
+          ],
+          [
+            77.298,
+            28.567
+          ],
+          [
+            77.313,
+            28.545
+          ],
+          [
+            77.322,
+            28.532
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "name": "Brahmaputra River",
+        "region": "Guwahati, Assam, India",
+        "datum_elev_m": 49,
+        "latest_discharge_m3s": 2587.21
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            91.622,
+            26.152
+          ],
+          [
+            91.652,
+            26.166
+          ],
+          [
+            91.678,
+            26.178
+          ],
+          [
+            91.712,
+            26.186
+          ],
+          [
+            91.742,
+            26.192
+          ],
+          [
+            91.771,
+            26.201
+          ],
+          [
+            91.805,
+            26.208
+          ],
+          [
+            91.838,
+            26.215
+          ],
+          [
+            91.868,
+            26.224
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "buffalo-bayou-houston",
+        "name": "Buffalo Bayou",
+        "region": "Houston, Texas, USA",
+        "datum_elev_m": 9,
+        "latest_discharge_m3s": 0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -95.462,
+            29.761
+          ],
+          [
+            -95.438,
+            29.762
+          ],
+          [
+            -95.412,
+            29.761
+          ],
+          [
+            -95.388,
+            29.762
+          ],
+          [
+            -95.366,
+            29.763
+          ],
+          [
+            -95.342,
+            29.76
+          ],
+          [
+            -95.318,
+            29.754
+          ],
+          [
+            -95.295,
+            29.744
+          ],
+          [
+            -95.278,
+            29.739
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "name": "Danube River",
+        "region": "Vienna, Austria",
+        "datum_elev_m": 156,
+        "latest_discharge_m3s": 1673.94
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.342,
+            48.278
+          ],
+          [
+            16.365,
+            48.262
+          ],
+          [
+            16.382,
+            48.248
+          ],
+          [
+            16.401,
+            48.232
+          ],
+          [
+            16.422,
+            48.215
+          ],
+          [
+            16.445,
+            48.198
+          ],
+          [
+            16.472,
+            48.181
+          ],
+          [
+            16.492,
+            48.171
+          ]
+        ]
+      }
+    }
+  ]
+}

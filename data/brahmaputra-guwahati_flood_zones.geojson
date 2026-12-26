@@ -1,0 +1,5178 @@
+{
+  "type": "FeatureCollection",
+  "name": "brahmaputra-guwahati_flood_zones",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "properties": {
+    "basin_id": "brahmaputra-guwahati",
+    "basin_name": "Brahmaputra Basin",
+    "source": "Open-Meteo Copernicus DEM 90m + HAND Flood Model",
+    "generated_at": "2026-12-26T15:35:08.940Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C0",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 3.36,
+        "hand_m": 5.94,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.12,
+        "depth_extreme_m": 2.14,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.115
+            ],
+            [
+              91.63667,
+              26.115
+            ],
+            [
+              91.63667,
+              26.129
+            ],
+            [
+              91.615,
+              26.129
+            ],
+            [
+              91.615,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C1",
+        "elevation_m": 44,
+        "river_elev_m": 42,
+        "dist_to_river_km": 4.13,
+        "hand_m": 3.16,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 2.12,
+        "depth_extreme_m": 3.95,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.115
+            ],
+            [
+              91.65833,
+              26.115
+            ],
+            [
+              91.65833,
+              26.129
+            ],
+            [
+              91.63667,
+              26.129
+            ],
+            [
+              91.63667,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C2",
+        "elevation_m": 47,
+        "river_elev_m": 54,
+        "dist_to_river_km": 5.13,
+        "hand_m": 1.44,
+        "area_km2": 3.367,
+        "depth_25yr_m": 1.32,
+        "depth_100yr_m": 3.36,
+        "depth_extreme_m": 5.06,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.115
+            ],
+            [
+              91.68,
+              26.115
+            ],
+            [
+              91.68,
+              26.129
+            ],
+            [
+              91.65833,
+              26.129
+            ],
+            [
+              91.65833,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C3",
+        "elevation_m": 55,
+        "river_elev_m": 54,
+        "dist_to_river_km": 6.12,
+        "hand_m": 2.71,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0.28,
+        "depth_100yr_m": 2.45,
+        "depth_extreme_m": 4.24,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.115
+            ],
+            [
+              91.70167,
+              26.115
+            ],
+            [
+              91.70167,
+              26.129
+            ],
+            [
+              91.68,
+              26.129
+            ],
+            [
+              91.68,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C4",
+        "elevation_m": 137,
+        "river_elev_m": 42,
+        "dist_to_river_km": 6.9,
+        "hand_m": 96.93,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.115
+            ],
+            [
+              91.72333,
+              26.115
+            ],
+            [
+              91.72333,
+              26.129
+            ],
+            [
+              91.70167,
+              26.129
+            ],
+            [
+              91.70167,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C5",
+        "elevation_m": 53,
+        "river_elev_m": 55,
+        "dist_to_river_km": 7.43,
+        "hand_m": 2.08,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0.79,
+        "depth_100yr_m": 2.9,
+        "depth_extreme_m": 4.65,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.115
+            ],
+            [
+              91.745,
+              26.115
+            ],
+            [
+              91.745,
+              26.129
+            ],
+            [
+              91.72333,
+              26.129
+            ],
+            [
+              91.72333,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C6",
+        "elevation_m": 51,
+        "river_elev_m": 44,
+        "dist_to_river_km": 7.9,
+        "hand_m": 9.21,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.01,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.115
+            ],
+            [
+              91.76667,
+              26.115
+            ],
+            [
+              91.76667,
+              26.129
+            ],
+            [
+              91.745,
+              26.129
+            ],
+            [
+              91.745,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C7",
+        "elevation_m": 56,
+        "river_elev_m": 44,
+        "dist_to_river_km": 8.51,
+        "hand_m": 14.38,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.115
+            ],
+            [
+              91.78833,
+              26.115
+            ],
+            [
+              91.78833,
+              26.129
+            ],
+            [
+              91.76667,
+              26.129
+            ],
+            [
+              91.76667,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C8",
+        "elevation_m": 62,
+        "river_elev_m": 46,
+        "dist_to_river_km": 9.19,
+        "hand_m": 18.57,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.115
+            ],
+            [
+              91.81,
+              26.115
+            ],
+            [
+              91.81,
+              26.129
+            ],
+            [
+              91.78833,
+              26.129
+            ],
+            [
+              91.78833,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C9",
+        "elevation_m": 70,
+        "river_elev_m": 47,
+        "dist_to_river_km": 9.67,
+        "hand_m": 25.71,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.115
+            ],
+            [
+              91.83167,
+              26.115
+            ],
+            [
+              91.83167,
+              26.129
+            ],
+            [
+              91.81,
+              26.129
+            ],
+            [
+              91.81,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C10",
+        "elevation_m": 202,
+        "river_elev_m": 47,
+        "dist_to_river_km": 10.17,
+        "hand_m": 157.85,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.115
+            ],
+            [
+              91.85333,
+              26.115
+            ],
+            [
+              91.85333,
+              26.129
+            ],
+            [
+              91.83167,
+              26.129
+            ],
+            [
+              91.83167,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R0C11",
+        "elevation_m": 234,
+        "river_elev_m": 47,
+        "dist_to_river_km": 10.67,
+        "hand_m": 189.99,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.115
+            ],
+            [
+              91.875,
+              26.115
+            ],
+            [
+              91.875,
+              26.129
+            ],
+            [
+              91.85333,
+              26.129
+            ],
+            [
+              91.85333,
+              26.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C0",
+        "elevation_m": 48,
+        "river_elev_m": 42,
+        "dist_to_river_km": 1.82,
+        "hand_m": 6.51,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.77,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.129
+            ],
+            [
+              91.63667,
+              26.129
+            ],
+            [
+              91.63667,
+              26.143
+            ],
+            [
+              91.615,
+              26.143
+            ],
+            [
+              91.615,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C1",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 2.75,
+        "hand_m": 5.77,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.25,
+        "depth_extreme_m": 2.25,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.129
+            ],
+            [
+              91.65833,
+              26.129
+            ],
+            [
+              91.65833,
+              26.143
+            ],
+            [
+              91.63667,
+              26.143
+            ],
+            [
+              91.63667,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C2",
+        "elevation_m": 50,
+        "river_elev_m": 54,
+        "dist_to_river_km": 3.75,
+        "hand_m": 1.05,
+        "area_km2": 3.367,
+        "depth_25yr_m": 1.64,
+        "depth_100yr_m": 3.64,
+        "depth_extreme_m": 5.32,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.129
+            ],
+            [
+              91.68,
+              26.129
+            ],
+            [
+              91.68,
+              26.143
+            ],
+            [
+              91.65833,
+              26.143
+            ],
+            [
+              91.65833,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C3",
+        "elevation_m": 159,
+        "river_elev_m": 42,
+        "dist_to_river_km": 4.74,
+        "hand_m": 118.33,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.129
+            ],
+            [
+              91.70167,
+              26.129
+            ],
+            [
+              91.70167,
+              26.143
+            ],
+            [
+              91.68,
+              26.143
+            ],
+            [
+              91.68,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C4",
+        "elevation_m": 173,
+        "river_elev_m": 55,
+        "dist_to_river_km": 5.39,
+        "hand_m": 119.51,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.129
+            ],
+            [
+              91.72333,
+              26.129
+            ],
+            [
+              91.72333,
+              26.143
+            ],
+            [
+              91.70167,
+              26.143
+            ],
+            [
+              91.70167,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C5",
+        "elevation_m": 52,
+        "river_elev_m": 55,
+        "dist_to_river_km": 5.91,
+        "hand_m": 1.65,
+        "area_km2": 3.367,
+        "depth_25yr_m": 1.15,
+        "depth_100yr_m": 3.21,
+        "depth_extreme_m": 4.93,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.129
+            ],
+            [
+              91.745,
+              26.129
+            ],
+            [
+              91.745,
+              26.143
+            ],
+            [
+              91.72333,
+              26.143
+            ],
+            [
+              91.72333,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C6",
+        "elevation_m": 57,
+        "river_elev_m": 44,
+        "dist_to_river_km": 6.38,
+        "hand_m": 14.79,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.129
+            ],
+            [
+              91.76667,
+              26.129
+            ],
+            [
+              91.76667,
+              26.143
+            ],
+            [
+              91.745,
+              26.143
+            ],
+            [
+              91.745,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C7",
+        "elevation_m": 56,
+        "river_elev_m": 44,
+        "dist_to_river_km": 7.04,
+        "hand_m": 13.97,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.129
+            ],
+            [
+              91.78833,
+              26.129
+            ],
+            [
+              91.78833,
+              26.143
+            ],
+            [
+              91.76667,
+              26.143
+            ],
+            [
+              91.76667,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C8",
+        "elevation_m": 57,
+        "river_elev_m": 46,
+        "dist_to_river_km": 7.67,
+        "hand_m": 13.15,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.129
+            ],
+            [
+              91.81,
+              26.129
+            ],
+            [
+              91.81,
+              26.143
+            ],
+            [
+              91.78833,
+              26.143
+            ],
+            [
+              91.78833,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C9",
+        "elevation_m": 56,
+        "river_elev_m": 47,
+        "dist_to_river_km": 8.16,
+        "hand_m": 11.28,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.129
+            ],
+            [
+              91.83167,
+              26.129
+            ],
+            [
+              91.83167,
+              26.143
+            ],
+            [
+              91.81,
+              26.143
+            ],
+            [
+              91.81,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C10",
+        "elevation_m": 60,
+        "river_elev_m": 47,
+        "dist_to_river_km": 8.65,
+        "hand_m": 15.42,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.129
+            ],
+            [
+              91.85333,
+              26.129
+            ],
+            [
+              91.85333,
+              26.143
+            ],
+            [
+              91.83167,
+              26.143
+            ],
+            [
+              91.83167,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R1C11",
+        "elevation_m": 165,
+        "river_elev_m": 47,
+        "dist_to_river_km": 9.16,
+        "hand_m": 120.57,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.129
+            ],
+            [
+              91.875,
+              26.129
+            ],
+            [
+              91.875,
+              26.143
+            ],
+            [
+              91.85333,
+              26.143
+            ],
+            [
+              91.85333,
+              26.129
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C0",
+        "elevation_m": 42,
+        "river_elev_m": 42,
+        "dist_to_river_km": 0.37,
+        "hand_m": 0.1,
+        "area_km2": 3.367,
+        "depth_25yr_m": 2.42,
+        "depth_100yr_m": 4.33,
+        "depth_extreme_m": 5.94,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.143
+            ],
+            [
+              91.63667,
+              26.143
+            ],
+            [
+              91.63667,
+              26.157
+            ],
+            [
+              91.615,
+              26.157
+            ],
+            [
+              91.615,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C1",
+        "elevation_m": 49,
+        "river_elev_m": 54,
+        "dist_to_river_km": 1.37,
+        "hand_m": 0.38,
+        "area_km2": 3.367,
+        "depth_25yr_m": 2.19,
+        "depth_100yr_m": 4.13,
+        "depth_extreme_m": 5.75,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.143
+            ],
+            [
+              91.65833,
+              26.143
+            ],
+            [
+              91.65833,
+              26.157
+            ],
+            [
+              91.63667,
+              26.157
+            ],
+            [
+              91.63667,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C2",
+        "elevation_m": 54,
+        "river_elev_m": 54,
+        "dist_to_river_km": 2.37,
+        "hand_m": 0.66,
+        "area_km2": 3.367,
+        "depth_25yr_m": 1.96,
+        "depth_100yr_m": 3.92,
+        "depth_extreme_m": 5.57,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.143
+            ],
+            [
+              91.68,
+              26.143
+            ],
+            [
+              91.68,
+              26.157
+            ],
+            [
+              91.65833,
+              26.157
+            ],
+            [
+              91.65833,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C3",
+        "elevation_m": 53,
+        "river_elev_m": 42,
+        "dist_to_river_km": 3.34,
+        "hand_m": 11.93,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.143
+            ],
+            [
+              91.70167,
+              26.143
+            ],
+            [
+              91.70167,
+              26.157
+            ],
+            [
+              91.68,
+              26.157
+            ],
+            [
+              91.68,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C4",
+        "elevation_m": 119,
+        "river_elev_m": 55,
+        "dist_to_river_km": 3.88,
+        "hand_m": 65.09,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.143
+            ],
+            [
+              91.72333,
+              26.143
+            ],
+            [
+              91.72333,
+              26.157
+            ],
+            [
+              91.70167,
+              26.157
+            ],
+            [
+              91.70167,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C5",
+        "elevation_m": 52,
+        "river_elev_m": 55,
+        "dist_to_river_km": 4.39,
+        "hand_m": 1.23,
+        "area_km2": 3.367,
+        "depth_25yr_m": 1.49,
+        "depth_100yr_m": 3.51,
+        "depth_extreme_m": 5.2,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.143
+            ],
+            [
+              91.745,
+              26.143
+            ],
+            [
+              91.745,
+              26.157
+            ],
+            [
+              91.72333,
+              26.157
+            ],
+            [
+              91.72333,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C6",
+        "elevation_m": 181,
+        "river_elev_m": 44,
+        "dist_to_river_km": 4.87,
+        "hand_m": 138.36,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.143
+            ],
+            [
+              91.76667,
+              26.143
+            ],
+            [
+              91.76667,
+              26.157
+            ],
+            [
+              91.745,
+              26.157
+            ],
+            [
+              91.745,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C7",
+        "elevation_m": 147,
+        "river_elev_m": 46,
+        "dist_to_river_km": 5.57,
+        "hand_m": 102.56,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.143
+            ],
+            [
+              91.78833,
+              26.143
+            ],
+            [
+              91.78833,
+              26.157
+            ],
+            [
+              91.76667,
+              26.157
+            ],
+            [
+              91.76667,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C8",
+        "elevation_m": 61,
+        "river_elev_m": 46,
+        "dist_to_river_km": 6.16,
+        "hand_m": 16.72,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.143
+            ],
+            [
+              91.81,
+              26.143
+            ],
+            [
+              91.81,
+              26.157
+            ],
+            [
+              91.78833,
+              26.157
+            ],
+            [
+              91.78833,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C9",
+        "elevation_m": 52,
+        "river_elev_m": 47,
+        "dist_to_river_km": 6.64,
+        "hand_m": 6.86,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.54,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.143
+            ],
+            [
+              91.83167,
+              26.143
+            ],
+            [
+              91.83167,
+              26.157
+            ],
+            [
+              91.81,
+              26.157
+            ],
+            [
+              91.81,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C10",
+        "elevation_m": 57,
+        "river_elev_m": 47,
+        "dist_to_river_km": 7.14,
+        "hand_m": 12,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.143
+            ],
+            [
+              91.85333,
+              26.143
+            ],
+            [
+              91.85333,
+              26.157
+            ],
+            [
+              91.83167,
+              26.157
+            ],
+            [
+              91.83167,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R2C11",
+        "elevation_m": 69,
+        "river_elev_m": 47,
+        "dist_to_river_km": 7.68,
+        "hand_m": 24.15,
+        "area_km2": 3.367,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.143
+            ],
+            [
+              91.875,
+              26.143
+            ],
+            [
+              91.875,
+              26.157
+            ],
+            [
+              91.85333,
+              26.157
+            ],
+            [
+              91.85333,
+              26.143
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C0",
+        "elevation_m": 48,
+        "river_elev_m": 42,
+        "dist_to_river_km": 1.01,
+        "hand_m": 6.28,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.92,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.157
+            ],
+            [
+              91.63667,
+              26.157
+            ],
+            [
+              91.63667,
+              26.171
+            ],
+            [
+              91.615,
+              26.171
+            ],
+            [
+              91.615,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C1",
+        "elevation_m": 50,
+        "river_elev_m": 54,
+        "dist_to_river_km": 0.01,
+        "hand_m": 0,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.5,
+        "depth_100yr_m": 4.4,
+        "depth_extreme_m": 6,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.157
+            ],
+            [
+              91.65833,
+              26.157
+            ],
+            [
+              91.65833,
+              26.171
+            ],
+            [
+              91.63667,
+              26.171
+            ],
+            [
+              91.63667,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C2",
+        "elevation_m": 50,
+        "river_elev_m": 54,
+        "dist_to_river_km": 0.98,
+        "hand_m": 0.27,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.28,
+        "depth_100yr_m": 4.21,
+        "depth_extreme_m": 5.82,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.157
+            ],
+            [
+              91.68,
+              26.157
+            ],
+            [
+              91.68,
+              26.171
+            ],
+            [
+              91.65833,
+              26.171
+            ],
+            [
+              91.65833,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C3",
+        "elevation_m": 56,
+        "river_elev_m": 42,
+        "dist_to_river_km": 1.83,
+        "hand_m": 14.51,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.157
+            ],
+            [
+              91.70167,
+              26.157
+            ],
+            [
+              91.70167,
+              26.171
+            ],
+            [
+              91.68,
+              26.171
+            ],
+            [
+              91.68,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C4",
+        "elevation_m": 94,
+        "river_elev_m": 55,
+        "dist_to_river_km": 2.38,
+        "hand_m": 39.67,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.157
+            ],
+            [
+              91.72333,
+              26.157
+            ],
+            [
+              91.72333,
+              26.171
+            ],
+            [
+              91.70167,
+              26.171
+            ],
+            [
+              91.70167,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C5",
+        "elevation_m": 109,
+        "river_elev_m": 44,
+        "dist_to_river_km": 2.87,
+        "hand_m": 65.8,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.157
+            ],
+            [
+              91.745,
+              26.157
+            ],
+            [
+              91.745,
+              26.171
+            ],
+            [
+              91.72333,
+              26.171
+            ],
+            [
+              91.72333,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C6",
+        "elevation_m": 52,
+        "river_elev_m": 44,
+        "dist_to_river_km": 3.39,
+        "hand_m": 8.95,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.18,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.157
+            ],
+            [
+              91.76667,
+              26.157
+            ],
+            [
+              91.76667,
+              26.171
+            ],
+            [
+              91.745,
+              26.171
+            ],
+            [
+              91.745,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C7",
+        "elevation_m": 53,
+        "river_elev_m": 46,
+        "dist_to_river_km": 4.1,
+        "hand_m": 8.15,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.7,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.157
+            ],
+            [
+              91.78833,
+              26.157
+            ],
+            [
+              91.78833,
+              26.171
+            ],
+            [
+              91.76667,
+              26.171
+            ],
+            [
+              91.76667,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C8",
+        "elevation_m": 183,
+        "river_elev_m": 47,
+        "dist_to_river_km": 4.64,
+        "hand_m": 137.3,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.157
+            ],
+            [
+              91.81,
+              26.157
+            ],
+            [
+              91.81,
+              26.171
+            ],
+            [
+              91.78833,
+              26.171
+            ],
+            [
+              91.78833,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C9",
+        "elevation_m": 128,
+        "river_elev_m": 47,
+        "dist_to_river_km": 5.12,
+        "hand_m": 82.43,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.157
+            ],
+            [
+              91.83167,
+              26.157
+            ],
+            [
+              91.83167,
+              26.171
+            ],
+            [
+              91.81,
+              26.171
+            ],
+            [
+              91.81,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C10",
+        "elevation_m": 64,
+        "river_elev_m": 47,
+        "dist_to_river_km": 5.62,
+        "hand_m": 18.57,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.157
+            ],
+            [
+              91.85333,
+              26.157
+            ],
+            [
+              91.85333,
+              26.171
+            ],
+            [
+              91.83167,
+              26.171
+            ],
+            [
+              91.83167,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R3C11",
+        "elevation_m": 195,
+        "river_elev_m": 47,
+        "dist_to_river_km": 6.21,
+        "hand_m": 149.74,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.157
+            ],
+            [
+              91.875,
+              26.157
+            ],
+            [
+              91.875,
+              26.171
+            ],
+            [
+              91.85333,
+              26.171
+            ],
+            [
+              91.85333,
+              26.157
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C0",
+        "elevation_m": 42,
+        "river_elev_m": 42,
+        "dist_to_river_km": 2.39,
+        "hand_m": 0.67,
+        "area_km2": 3.366,
+        "depth_25yr_m": 1.95,
+        "depth_100yr_m": 3.92,
+        "depth_extreme_m": 5.56,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.171
+            ],
+            [
+              91.63667,
+              26.171
+            ],
+            [
+              91.63667,
+              26.185
+            ],
+            [
+              91.615,
+              26.185
+            ],
+            [
+              91.615,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C1",
+        "elevation_m": 42,
+        "river_elev_m": 54,
+        "dist_to_river_km": 1.39,
+        "hand_m": 0.39,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.18,
+        "depth_100yr_m": 4.12,
+        "depth_extreme_m": 5.75,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.171
+            ],
+            [
+              91.65833,
+              26.171
+            ],
+            [
+              91.65833,
+              26.185
+            ],
+            [
+              91.63667,
+              26.185
+            ],
+            [
+              91.63667,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C2",
+        "elevation_m": 42,
+        "river_elev_m": 42,
+        "dist_to_river_km": 0.4,
+        "hand_m": 0.11,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.41,
+        "depth_100yr_m": 4.32,
+        "depth_extreme_m": 5.93,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.171
+            ],
+            [
+              91.68,
+              26.171
+            ],
+            [
+              91.68,
+              26.185
+            ],
+            [
+              91.65833,
+              26.185
+            ],
+            [
+              91.65833,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C3",
+        "elevation_m": 42,
+        "river_elev_m": 42,
+        "dist_to_river_km": 0.32,
+        "hand_m": 0.09,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.43,
+        "depth_100yr_m": 4.34,
+        "depth_extreme_m": 5.94,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.171
+            ],
+            [
+              91.70167,
+              26.171
+            ],
+            [
+              91.70167,
+              26.185
+            ],
+            [
+              91.68,
+              26.185
+            ],
+            [
+              91.68,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C4",
+        "elevation_m": 42,
+        "river_elev_m": 55,
+        "dist_to_river_km": 0.87,
+        "hand_m": 0.24,
+        "area_km2": 3.366,
+        "depth_25yr_m": 2.3,
+        "depth_100yr_m": 4.23,
+        "depth_extreme_m": 5.84,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.171
+            ],
+            [
+              91.72333,
+              26.171
+            ],
+            [
+              91.72333,
+              26.185
+            ],
+            [
+              91.70167,
+              26.185
+            ],
+            [
+              91.70167,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C5",
+        "elevation_m": 55,
+        "river_elev_m": 44,
+        "dist_to_river_km": 1.35,
+        "hand_m": 11.38,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.171
+            ],
+            [
+              91.745,
+              26.171
+            ],
+            [
+              91.745,
+              26.185
+            ],
+            [
+              91.72333,
+              26.185
+            ],
+            [
+              91.72333,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C6",
+        "elevation_m": 54,
+        "river_elev_m": 44,
+        "dist_to_river_km": 1.92,
+        "hand_m": 10.54,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.171
+            ],
+            [
+              91.76667,
+              26.171
+            ],
+            [
+              91.76667,
+              26.185
+            ],
+            [
+              91.745,
+              26.185
+            ],
+            [
+              91.745,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C7",
+        "elevation_m": 54,
+        "river_elev_m": 46,
+        "dist_to_river_km": 2.63,
+        "hand_m": 8.74,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.32,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.171
+            ],
+            [
+              91.78833,
+              26.171
+            ],
+            [
+              91.78833,
+              26.185
+            ],
+            [
+              91.76667,
+              26.185
+            ],
+            [
+              91.76667,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C8",
+        "elevation_m": 58,
+        "river_elev_m": 47,
+        "dist_to_river_km": 3.12,
+        "hand_m": 11.87,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.171
+            ],
+            [
+              91.81,
+              26.171
+            ],
+            [
+              91.81,
+              26.185
+            ],
+            [
+              91.78833,
+              26.185
+            ],
+            [
+              91.78833,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C9",
+        "elevation_m": 60,
+        "river_elev_m": 47,
+        "dist_to_river_km": 3.61,
+        "hand_m": 14.01,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.171
+            ],
+            [
+              91.83167,
+              26.171
+            ],
+            [
+              91.83167,
+              26.185
+            ],
+            [
+              91.81,
+              26.185
+            ],
+            [
+              91.81,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C10",
+        "elevation_m": 57,
+        "river_elev_m": 47,
+        "dist_to_river_km": 4.11,
+        "hand_m": 11.15,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.171
+            ],
+            [
+              91.85333,
+              26.171
+            ],
+            [
+              91.85333,
+              26.185
+            ],
+            [
+              91.83167,
+              26.185
+            ],
+            [
+              91.83167,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R4C11",
+        "elevation_m": 266,
+        "river_elev_m": 47,
+        "dist_to_river_km": 4.73,
+        "hand_m": 220.32,
+        "area_km2": 3.366,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.171
+            ],
+            [
+              91.875,
+              26.171
+            ],
+            [
+              91.875,
+              26.185
+            ],
+            [
+              91.85333,
+              26.185
+            ],
+            [
+              91.85333,
+              26.171
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C0",
+        "elevation_m": 48,
+        "river_elev_m": 54,
+        "dist_to_river_km": 3.77,
+        "hand_m": 1.06,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1.63,
+        "depth_100yr_m": 3.64,
+        "depth_extreme_m": 5.31,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.185
+            ],
+            [
+              91.63667,
+              26.185
+            ],
+            [
+              91.63667,
+              26.199
+            ],
+            [
+              91.615,
+              26.199
+            ],
+            [
+              91.615,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C1",
+        "elevation_m": 134,
+        "river_elev_m": 54,
+        "dist_to_river_km": 2.78,
+        "hand_m": 80.78,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.185
+            ],
+            [
+              91.65833,
+              26.185
+            ],
+            [
+              91.65833,
+              26.199
+            ],
+            [
+              91.63667,
+              26.199
+            ],
+            [
+              91.63667,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C2",
+        "elevation_m": 51,
+        "river_elev_m": 42,
+        "dist_to_river_km": 1.79,
+        "hand_m": 9.5,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.185
+            ],
+            [
+              91.68,
+              26.185
+            ],
+            [
+              91.68,
+              26.199
+            ],
+            [
+              91.65833,
+              26.199
+            ],
+            [
+              91.65833,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C3",
+        "elevation_m": 72,
+        "river_elev_m": 42,
+        "dist_to_river_km": 1.18,
+        "hand_m": 30.33,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.185
+            ],
+            [
+              91.70167,
+              26.185
+            ],
+            [
+              91.70167,
+              26.199
+            ],
+            [
+              91.68,
+              26.199
+            ],
+            [
+              91.68,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C4",
+        "elevation_m": 52,
+        "river_elev_m": 55,
+        "dist_to_river_km": 0.64,
+        "hand_m": 0.18,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.35,
+        "depth_100yr_m": 4.27,
+        "depth_extreme_m": 5.88,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.185
+            ],
+            [
+              91.72333,
+              26.185
+            ],
+            [
+              91.72333,
+              26.199
+            ],
+            [
+              91.70167,
+              26.199
+            ],
+            [
+              91.70167,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C5",
+        "elevation_m": 43,
+        "river_elev_m": 44,
+        "dist_to_river_km": 0.17,
+        "hand_m": 0.05,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.46,
+        "depth_100yr_m": 4.36,
+        "depth_extreme_m": 5.97,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.185
+            ],
+            [
+              91.745,
+              26.185
+            ],
+            [
+              91.745,
+              26.199
+            ],
+            [
+              91.72333,
+              26.199
+            ],
+            [
+              91.72333,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C6",
+        "elevation_m": 57,
+        "river_elev_m": 44,
+        "dist_to_river_km": 0.45,
+        "hand_m": 13.13,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.185
+            ],
+            [
+              91.76667,
+              26.185
+            ],
+            [
+              91.76667,
+              26.199
+            ],
+            [
+              91.745,
+              26.199
+            ],
+            [
+              91.745,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C7",
+        "elevation_m": 157,
+        "river_elev_m": 46,
+        "dist_to_river_km": 1.12,
+        "hand_m": 111.31,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.185
+            ],
+            [
+              91.78833,
+              26.185
+            ],
+            [
+              91.78833,
+              26.199
+            ],
+            [
+              91.76667,
+              26.199
+            ],
+            [
+              91.76667,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C8",
+        "elevation_m": 71,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.6,
+        "hand_m": 24.45,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.185
+            ],
+            [
+              91.81,
+              26.185
+            ],
+            [
+              91.81,
+              26.199
+            ],
+            [
+              91.78833,
+              26.199
+            ],
+            [
+              91.78833,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C9",
+        "elevation_m": 142,
+        "river_elev_m": 47,
+        "dist_to_river_km": 2.09,
+        "hand_m": 95.59,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.185
+            ],
+            [
+              91.83167,
+              26.185
+            ],
+            [
+              91.83167,
+              26.199
+            ],
+            [
+              91.81,
+              26.199
+            ],
+            [
+              91.81,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C10",
+        "elevation_m": 51,
+        "river_elev_m": 47,
+        "dist_to_river_km": 2.59,
+        "hand_m": 4.73,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.99,
+        "depth_extreme_m": 2.93,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.185
+            ],
+            [
+              91.85333,
+              26.185
+            ],
+            [
+              91.85333,
+              26.199
+            ],
+            [
+              91.83167,
+              26.199
+            ],
+            [
+              91.83167,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R5C11",
+        "elevation_m": 183,
+        "river_elev_m": 47,
+        "dist_to_river_km": 3.25,
+        "hand_m": 136.91,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.185
+            ],
+            [
+              91.875,
+              26.185
+            ],
+            [
+              91.875,
+              26.199
+            ],
+            [
+              91.85333,
+              26.199
+            ],
+            [
+              91.85333,
+              26.185
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C0",
+        "elevation_m": 42,
+        "river_elev_m": 54,
+        "dist_to_river_km": 5.15,
+        "hand_m": 1.44,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1.32,
+        "depth_100yr_m": 3.36,
+        "depth_extreme_m": 5.06,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.199
+            ],
+            [
+              91.63667,
+              26.199
+            ],
+            [
+              91.63667,
+              26.213
+            ],
+            [
+              91.615,
+              26.213
+            ],
+            [
+              91.615,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C1",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 4.16,
+        "hand_m": 6.16,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 2,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.199
+            ],
+            [
+              91.65833,
+              26.199
+            ],
+            [
+              91.65833,
+              26.213
+            ],
+            [
+              91.63667,
+              26.213
+            ],
+            [
+              91.63667,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C2",
+        "elevation_m": 259,
+        "river_elev_m": 42,
+        "dist_to_river_km": 3.24,
+        "hand_m": 217.91,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.199
+            ],
+            [
+              91.68,
+              26.199
+            ],
+            [
+              91.68,
+              26.213
+            ],
+            [
+              91.65833,
+              26.213
+            ],
+            [
+              91.65833,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C3",
+        "elevation_m": 48,
+        "river_elev_m": 55,
+        "dist_to_river_km": 2.69,
+        "hand_m": 0.75,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1.89,
+        "depth_100yr_m": 3.86,
+        "depth_extreme_m": 5.51,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.199
+            ],
+            [
+              91.70167,
+              26.199
+            ],
+            [
+              91.70167,
+              26.213
+            ],
+            [
+              91.68,
+              26.213
+            ],
+            [
+              91.68,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C4",
+        "elevation_m": 50,
+        "river_elev_m": 55,
+        "dist_to_river_km": 2.16,
+        "hand_m": 0.6,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.01,
+        "depth_100yr_m": 3.97,
+        "depth_extreme_m": 5.61,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.199
+            ],
+            [
+              91.72333,
+              26.199
+            ],
+            [
+              91.72333,
+              26.213
+            ],
+            [
+              91.70167,
+              26.213
+            ],
+            [
+              91.70167,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C5",
+        "elevation_m": 56,
+        "river_elev_m": 44,
+        "dist_to_river_km": 1.69,
+        "hand_m": 12.47,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.199
+            ],
+            [
+              91.745,
+              26.199
+            ],
+            [
+              91.745,
+              26.213
+            ],
+            [
+              91.72333,
+              26.213
+            ],
+            [
+              91.72333,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C6",
+        "elevation_m": 45,
+        "river_elev_m": 46,
+        "dist_to_river_km": 1.02,
+        "hand_m": 0.29,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.26,
+        "depth_100yr_m": 4.19,
+        "depth_extreme_m": 5.81,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.199
+            ],
+            [
+              91.76667,
+              26.199
+            ],
+            [
+              91.76667,
+              26.213
+            ],
+            [
+              91.745,
+              26.213
+            ],
+            [
+              91.745,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C7",
+        "elevation_m": 46,
+        "river_elev_m": 46,
+        "dist_to_river_km": 0.4,
+        "hand_m": 0.11,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.41,
+        "depth_100yr_m": 4.32,
+        "depth_extreme_m": 5.93,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.199
+            ],
+            [
+              91.78833,
+              26.199
+            ],
+            [
+              91.78833,
+              26.213
+            ],
+            [
+              91.76667,
+              26.213
+            ],
+            [
+              91.76667,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C8",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 0.09,
+        "hand_m": 0.02,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.48,
+        "depth_100yr_m": 4.39,
+        "depth_extreme_m": 5.99,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.199
+            ],
+            [
+              91.81,
+              26.199
+            ],
+            [
+              91.81,
+              26.213
+            ],
+            [
+              91.78833,
+              26.213
+            ],
+            [
+              91.78833,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C9",
+        "elevation_m": 50,
+        "river_elev_m": 47,
+        "dist_to_river_km": 0.58,
+        "hand_m": 3.16,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 2.12,
+        "depth_extreme_m": 3.95,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.199
+            ],
+            [
+              91.83167,
+              26.199
+            ],
+            [
+              91.83167,
+              26.213
+            ],
+            [
+              91.81,
+              26.213
+            ],
+            [
+              91.81,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C10",
+        "elevation_m": 50,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.09,
+        "hand_m": 3.31,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 2.02,
+        "depth_extreme_m": 3.85,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.199
+            ],
+            [
+              91.85333,
+              26.199
+            ],
+            [
+              91.85333,
+              26.213
+            ],
+            [
+              91.83167,
+              26.213
+            ],
+            [
+              91.83167,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R6C11",
+        "elevation_m": 109,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.78,
+        "hand_m": 62.5,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.199
+            ],
+            [
+              91.875,
+              26.199
+            ],
+            [
+              91.875,
+              26.213
+            ],
+            [
+              91.85333,
+              26.213
+            ],
+            [
+              91.85333,
+              26.199
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C0",
+        "elevation_m": 48,
+        "river_elev_m": 54,
+        "dist_to_river_km": 6.53,
+        "hand_m": 1.83,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1,
+        "depth_100yr_m": 3.08,
+        "depth_extreme_m": 4.81,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.213
+            ],
+            [
+              91.63667,
+              26.213
+            ],
+            [
+              91.63667,
+              26.227
+            ],
+            [
+              91.615,
+              26.227
+            ],
+            [
+              91.615,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C1",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 5.54,
+        "hand_m": 6.55,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.74,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.213
+            ],
+            [
+              91.65833,
+              26.213
+            ],
+            [
+              91.65833,
+              26.227
+            ],
+            [
+              91.63667,
+              26.227
+            ],
+            [
+              91.63667,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C2",
+        "elevation_m": 141,
+        "river_elev_m": 42,
+        "dist_to_river_km": 4.74,
+        "hand_m": 100.33,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.213
+            ],
+            [
+              91.68,
+              26.213
+            ],
+            [
+              91.68,
+              26.227
+            ],
+            [
+              91.65833,
+              26.227
+            ],
+            [
+              91.65833,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C3",
+        "elevation_m": 255,
+        "river_elev_m": 55,
+        "dist_to_river_km": 4.19,
+        "hand_m": 201.17,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.213
+            ],
+            [
+              91.70167,
+              26.213
+            ],
+            [
+              91.70167,
+              26.227
+            ],
+            [
+              91.68,
+              26.227
+            ],
+            [
+              91.68,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C4",
+        "elevation_m": 48,
+        "river_elev_m": 55,
+        "dist_to_river_km": 3.68,
+        "hand_m": 1.03,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1.66,
+        "depth_100yr_m": 3.66,
+        "depth_extreme_m": 5.33,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.213
+            ],
+            [
+              91.72333,
+              26.213
+            ],
+            [
+              91.72333,
+              26.227
+            ],
+            [
+              91.70167,
+              26.227
+            ],
+            [
+              91.70167,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C5",
+        "elevation_m": 51,
+        "river_elev_m": 44,
+        "dist_to_river_km": 3.2,
+        "hand_m": 7.9,
+        "area_km2": 3.365,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.86,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.213
+            ],
+            [
+              91.745,
+              26.213
+            ],
+            [
+              91.745,
+              26.227
+            ],
+            [
+              91.72333,
+              26.227
+            ],
+            [
+              91.72333,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C6",
+        "elevation_m": 46,
+        "river_elev_m": 46,
+        "dist_to_river_km": 2.49,
+        "hand_m": 0.7,
+        "area_km2": 3.365,
+        "depth_25yr_m": 1.93,
+        "depth_100yr_m": 3.9,
+        "depth_extreme_m": 5.55,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.213
+            ],
+            [
+              91.76667,
+              26.213
+            ],
+            [
+              91.76667,
+              26.227
+            ],
+            [
+              91.745,
+              26.227
+            ],
+            [
+              91.745,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C7",
+        "elevation_m": 46,
+        "river_elev_m": 46,
+        "dist_to_river_km": 1.91,
+        "hand_m": 0.54,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.06,
+        "depth_100yr_m": 4.01,
+        "depth_extreme_m": 5.65,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.213
+            ],
+            [
+              91.78833,
+              26.213
+            ],
+            [
+              91.78833,
+              26.227
+            ],
+            [
+              91.76667,
+              26.227
+            ],
+            [
+              91.76667,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C8",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.43,
+        "hand_m": 0.4,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.17,
+        "depth_100yr_m": 4.11,
+        "depth_extreme_m": 5.74,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.213
+            ],
+            [
+              91.81,
+              26.213
+            ],
+            [
+              91.81,
+              26.227
+            ],
+            [
+              91.78833,
+              26.227
+            ],
+            [
+              91.78833,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C9",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 0.94,
+        "hand_m": 0.26,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.29,
+        "depth_100yr_m": 4.21,
+        "depth_extreme_m": 5.83,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.213
+            ],
+            [
+              91.83167,
+              26.213
+            ],
+            [
+              91.83167,
+              26.227
+            ],
+            [
+              91.81,
+              26.227
+            ],
+            [
+              91.81,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C10",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 0.38,
+        "hand_m": 0.11,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.41,
+        "depth_100yr_m": 4.32,
+        "depth_extreme_m": 5.93,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.213
+            ],
+            [
+              91.85333,
+              26.213
+            ],
+            [
+              91.85333,
+              26.227
+            ],
+            [
+              91.83167,
+              26.227
+            ],
+            [
+              91.83167,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R7C11",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 0.3,
+        "hand_m": 0.08,
+        "area_km2": 3.365,
+        "depth_25yr_m": 2.43,
+        "depth_100yr_m": 4.34,
+        "depth_extreme_m": 5.95,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.213
+            ],
+            [
+              91.875,
+              26.213
+            ],
+            [
+              91.875,
+              26.227
+            ],
+            [
+              91.85333,
+              26.227
+            ],
+            [
+              91.85333,
+              26.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C0",
+        "elevation_m": 51,
+        "river_elev_m": 54,
+        "dist_to_river_km": 7.92,
+        "hand_m": 2.22,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0.68,
+        "depth_100yr_m": 2.8,
+        "depth_extreme_m": 4.56,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.227
+            ],
+            [
+              91.63667,
+              26.227
+            ],
+            [
+              91.63667,
+              26.241
+            ],
+            [
+              91.615,
+              26.241
+            ],
+            [
+              91.615,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C1",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 6.93,
+        "hand_m": 6.94,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.49,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.227
+            ],
+            [
+              91.65833,
+              26.227
+            ],
+            [
+              91.65833,
+              26.241
+            ],
+            [
+              91.63667,
+              26.241
+            ],
+            [
+              91.63667,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C2",
+        "elevation_m": 78,
+        "river_elev_m": 42,
+        "dist_to_river_km": 6.25,
+        "hand_m": 37.75,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.227
+            ],
+            [
+              91.68,
+              26.227
+            ],
+            [
+              91.68,
+              26.241
+            ],
+            [
+              91.65833,
+              26.241
+            ],
+            [
+              91.65833,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C3",
+        "elevation_m": 55,
+        "river_elev_m": 55,
+        "dist_to_river_km": 5.7,
+        "hand_m": 1.6,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.19,
+        "depth_100yr_m": 3.25,
+        "depth_extreme_m": 4.96,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.227
+            ],
+            [
+              91.70167,
+              26.227
+            ],
+            [
+              91.70167,
+              26.241
+            ],
+            [
+              91.68,
+              26.241
+            ],
+            [
+              91.68,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C4",
+        "elevation_m": 49,
+        "river_elev_m": 55,
+        "dist_to_river_km": 5.2,
+        "hand_m": 1.46,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.3,
+        "depth_100yr_m": 3.35,
+        "depth_extreme_m": 5.05,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.227
+            ],
+            [
+              91.72333,
+              26.227
+            ],
+            [
+              91.72333,
+              26.241
+            ],
+            [
+              91.70167,
+              26.241
+            ],
+            [
+              91.70167,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C5",
+        "elevation_m": 49,
+        "river_elev_m": 44,
+        "dist_to_river_km": 4.67,
+        "hand_m": 6.31,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.9,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.227
+            ],
+            [
+              91.745,
+              26.227
+            ],
+            [
+              91.745,
+              26.241
+            ],
+            [
+              91.72333,
+              26.241
+            ],
+            [
+              91.72333,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C6",
+        "elevation_m": 51,
+        "river_elev_m": 46,
+        "dist_to_river_km": 3.96,
+        "hand_m": 6.11,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 2.03,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.227
+            ],
+            [
+              91.76667,
+              26.227
+            ],
+            [
+              91.76667,
+              26.241
+            ],
+            [
+              91.745,
+              26.241
+            ],
+            [
+              91.745,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C7",
+        "elevation_m": 46,
+        "river_elev_m": 46,
+        "dist_to_river_km": 3.43,
+        "hand_m": 0.96,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.71,
+        "depth_100yr_m": 3.71,
+        "depth_extreme_m": 5.38,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.227
+            ],
+            [
+              91.78833,
+              26.227
+            ],
+            [
+              91.78833,
+              26.241
+            ],
+            [
+              91.76667,
+              26.241
+            ],
+            [
+              91.76667,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C8",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 2.95,
+        "hand_m": 0.83,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.82,
+        "depth_100yr_m": 3.8,
+        "depth_extreme_m": 5.46,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.227
+            ],
+            [
+              91.81,
+              26.227
+            ],
+            [
+              91.81,
+              26.241
+            ],
+            [
+              91.78833,
+              26.241
+            ],
+            [
+              91.78833,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C9",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 2.45,
+        "hand_m": 0.69,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.93,
+        "depth_100yr_m": 3.9,
+        "depth_extreme_m": 5.55,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.227
+            ],
+            [
+              91.83167,
+              26.227
+            ],
+            [
+              91.83167,
+              26.241
+            ],
+            [
+              91.81,
+              26.241
+            ],
+            [
+              91.81,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C10",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.86,
+        "hand_m": 0.52,
+        "area_km2": 3.364,
+        "depth_25yr_m": 2.07,
+        "depth_100yr_m": 4.03,
+        "depth_extreme_m": 5.66,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.227
+            ],
+            [
+              91.85333,
+              26.227
+            ],
+            [
+              91.85333,
+              26.241
+            ],
+            [
+              91.83167,
+              26.241
+            ],
+            [
+              91.83167,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R8C11",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 1.18,
+        "hand_m": 0.33,
+        "area_km2": 3.364,
+        "depth_25yr_m": 2.23,
+        "depth_100yr_m": 4.16,
+        "depth_extreme_m": 5.79,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.227
+            ],
+            [
+              91.875,
+              26.227
+            ],
+            [
+              91.875,
+              26.241
+            ],
+            [
+              91.85333,
+              26.241
+            ],
+            [
+              91.85333,
+              26.227
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C0",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 9.3,
+        "hand_m": 7.6,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.06,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.615,
+              26.241
+            ],
+            [
+              91.63667,
+              26.241
+            ],
+            [
+              91.63667,
+              26.255
+            ],
+            [
+              91.615,
+              26.255
+            ],
+            [
+              91.615,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C1",
+        "elevation_m": 47,
+        "river_elev_m": 42,
+        "dist_to_river_km": 8.36,
+        "hand_m": 7.34,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.23,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.63667,
+              26.241
+            ],
+            [
+              91.65833,
+              26.241
+            ],
+            [
+              91.65833,
+              26.255
+            ],
+            [
+              91.63667,
+              26.255
+            ],
+            [
+              91.63667,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C2",
+        "elevation_m": 46,
+        "river_elev_m": 42,
+        "dist_to_river_km": 7.75,
+        "hand_m": 6.17,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.99,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.65833,
+              26.241
+            ],
+            [
+              91.68,
+              26.241
+            ],
+            [
+              91.68,
+              26.255
+            ],
+            [
+              91.65833,
+              26.255
+            ],
+            [
+              91.65833,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C3",
+        "elevation_m": 58,
+        "river_elev_m": 55,
+        "dist_to_river_km": 7.2,
+        "hand_m": 5.02,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.79,
+        "depth_extreme_m": 2.74,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.68,
+              26.241
+            ],
+            [
+              91.70167,
+              26.241
+            ],
+            [
+              91.70167,
+              26.255
+            ],
+            [
+              91.68,
+              26.255
+            ],
+            [
+              91.68,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C4",
+        "elevation_m": 55,
+        "river_elev_m": 44,
+        "dist_to_river_km": 6.72,
+        "hand_m": 12.88,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.70167,
+              26.241
+            ],
+            [
+              91.72333,
+              26.241
+            ],
+            [
+              91.72333,
+              26.255
+            ],
+            [
+              91.70167,
+              26.255
+            ],
+            [
+              91.70167,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C5",
+        "elevation_m": 49,
+        "river_elev_m": 44,
+        "dist_to_river_km": 6.14,
+        "hand_m": 6.72,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.63,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.72333,
+              26.241
+            ],
+            [
+              91.745,
+              26.241
+            ],
+            [
+              91.745,
+              26.255
+            ],
+            [
+              91.72333,
+              26.255
+            ],
+            [
+              91.72333,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C6",
+        "elevation_m": 55,
+        "river_elev_m": 46,
+        "dist_to_river_km": 5.44,
+        "hand_m": 10.52,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.745,
+              26.241
+            ],
+            [
+              91.76667,
+              26.241
+            ],
+            [
+              91.76667,
+              26.255
+            ],
+            [
+              91.745,
+              26.255
+            ],
+            [
+              91.745,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C7",
+        "elevation_m": 50,
+        "river_elev_m": 47,
+        "dist_to_river_km": 4.95,
+        "hand_m": 4.39,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 1.24,
+        "depth_extreme_m": 3.15,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.76667,
+              26.241
+            ],
+            [
+              91.78833,
+              26.241
+            ],
+            [
+              91.78833,
+              26.255
+            ],
+            [
+              91.76667,
+              26.255
+            ],
+            [
+              91.76667,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C8",
+        "elevation_m": 50,
+        "river_elev_m": 47,
+        "dist_to_river_km": 4.46,
+        "hand_m": 4.25,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 1.34,
+        "depth_extreme_m": 3.24,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.78833,
+              26.241
+            ],
+            [
+              91.81,
+              26.241
+            ],
+            [
+              91.81,
+              26.255
+            ],
+            [
+              91.78833,
+              26.255
+            ],
+            [
+              91.78833,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C9",
+        "elevation_m": 51,
+        "river_elev_m": 47,
+        "dist_to_river_km": 3.96,
+        "hand_m": 5.11,
+        "area_km2": 3.364,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.72,
+        "depth_extreme_m": 2.68,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.81,
+              26.241
+            ],
+            [
+              91.83167,
+              26.241
+            ],
+            [
+              91.83167,
+              26.255
+            ],
+            [
+              91.81,
+              26.255
+            ],
+            [
+              91.81,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C10",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 3.34,
+        "hand_m": 0.93,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.74,
+        "depth_100yr_m": 3.73,
+        "depth_extreme_m": 5.4,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.83167,
+              26.241
+            ],
+            [
+              91.85333,
+              26.241
+            ],
+            [
+              91.85333,
+              26.255
+            ],
+            [
+              91.83167,
+              26.255
+            ],
+            [
+              91.83167,
+              26.241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "cell_id": "BR-R9C11",
+        "elevation_m": 47,
+        "river_elev_m": 47,
+        "dist_to_river_km": 2.7,
+        "hand_m": 0.75,
+        "area_km2": 3.364,
+        "depth_25yr_m": 1.89,
+        "depth_100yr_m": 3.86,
+        "depth_extreme_m": 5.51,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              91.85333,
+              26.241
+            ],
+            [
+              91.875,
+              26.241
+            ],
+            [
+              91.875,
+              26.255
+            ],
+            [
+              91.85333,
+              26.255
+            ],
+            [
+              91.85333,
+              26.241
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

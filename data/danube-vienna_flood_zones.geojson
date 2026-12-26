@@ -1,0 +1,5178 @@
+{
+  "type": "FeatureCollection",
+  "name": "danube-vienna_flood_zones",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "properties": {
+    "basin_id": "danube-vienna",
+    "basin_name": "Danube Corridor",
+    "source": "Open-Meteo Copernicus DEM 90m + HAND Flood Model",
+    "generated_at": "2026-12-26T15:35:11.326Z"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C0",
+        "elevation_m": 228,
+        "river_elev_m": 160,
+        "dist_to_river_km": 8.26,
+        "hand_m": 70.31,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.165
+            ],
+            [
+              16.33917,
+              48.165
+            ],
+            [
+              16.33917,
+              48.177
+            ],
+            [
+              16.325,
+              48.177
+            ],
+            [
+              16.325,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C1",
+        "elevation_m": 232,
+        "river_elev_m": 160,
+        "dist_to_river_km": 7.45,
+        "hand_m": 74.09,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.165
+            ],
+            [
+              16.35333,
+              48.165
+            ],
+            [
+              16.35333,
+              48.177
+            ],
+            [
+              16.33917,
+              48.177
+            ],
+            [
+              16.33917,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C2",
+        "elevation_m": 235,
+        "river_elev_m": 160,
+        "dist_to_river_km": 6.67,
+        "hand_m": 76.87,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.165
+            ],
+            [
+              16.3675,
+              48.165
+            ],
+            [
+              16.3675,
+              48.177
+            ],
+            [
+              16.35333,
+              48.177
+            ],
+            [
+              16.35333,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C3",
+        "elevation_m": 229,
+        "river_elev_m": 159,
+        "dist_to_river_km": 5.89,
+        "hand_m": 71.65,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.165
+            ],
+            [
+              16.38167,
+              48.165
+            ],
+            [
+              16.38167,
+              48.177
+            ],
+            [
+              16.3675,
+              48.177
+            ],
+            [
+              16.3675,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C4",
+        "elevation_m": 222,
+        "river_elev_m": 159,
+        "dist_to_river_km": 5.11,
+        "hand_m": 64.43,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.165
+            ],
+            [
+              16.39583,
+              48.165
+            ],
+            [
+              16.39583,
+              48.177
+            ],
+            [
+              16.38167,
+              48.177
+            ],
+            [
+              16.38167,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C5",
+        "elevation_m": 190,
+        "river_elev_m": 159,
+        "dist_to_river_km": 4.33,
+        "hand_m": 32.21,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.165
+            ],
+            [
+              16.41,
+              48.165
+            ],
+            [
+              16.41,
+              48.177
+            ],
+            [
+              16.39583,
+              48.177
+            ],
+            [
+              16.39583,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C6",
+        "elevation_m": 179,
+        "river_elev_m": 159,
+        "dist_to_river_km": 3.6,
+        "hand_m": 21.01,
+        "area_km2": 1.402,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.165
+            ],
+            [
+              16.42417,
+              48.165
+            ],
+            [
+              16.42417,
+              48.177
+            ],
+            [
+              16.41,
+              48.177
+            ],
+            [
+              16.41,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C7",
+        "elevation_m": 157,
+        "river_elev_m": 159,
+        "dist_to_river_km": 2.88,
+        "hand_m": 0.81,
+        "area_km2": 1.402,
+        "depth_25yr_m": 1.44,
+        "depth_100yr_m": 2.92,
+        "depth_extreme_m": 4.47,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.165
+            ],
+            [
+              16.43833,
+              48.165
+            ],
+            [
+              16.43833,
+              48.177
+            ],
+            [
+              16.42417,
+              48.177
+            ],
+            [
+              16.42417,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C8",
+        "elevation_m": 157,
+        "river_elev_m": 158,
+        "dist_to_river_km": 2.16,
+        "hand_m": 0.61,
+        "area_km2": 1.402,
+        "depth_25yr_m": 1.6,
+        "depth_100yr_m": 3.06,
+        "depth_extreme_m": 4.6,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.165
+            ],
+            [
+              16.4525,
+              48.165
+            ],
+            [
+              16.4525,
+              48.177
+            ],
+            [
+              16.43833,
+              48.177
+            ],
+            [
+              16.43833,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C9",
+        "elevation_m": 156,
+        "river_elev_m": 158,
+        "dist_to_river_km": 1.44,
+        "hand_m": 0.4,
+        "area_km2": 1.402,
+        "depth_25yr_m": 1.77,
+        "depth_100yr_m": 3.21,
+        "depth_extreme_m": 4.74,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.165
+            ],
+            [
+              16.46667,
+              48.165
+            ],
+            [
+              16.46667,
+              48.177
+            ],
+            [
+              16.4525,
+              48.177
+            ],
+            [
+              16.4525,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C10",
+        "elevation_m": 159,
+        "river_elev_m": 158,
+        "dist_to_river_km": 0.81,
+        "hand_m": 1.23,
+        "area_km2": 1.402,
+        "depth_25yr_m": 1.09,
+        "depth_100yr_m": 2.61,
+        "depth_extreme_m": 4.2,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.165
+            ],
+            [
+              16.48083,
+              48.165
+            ],
+            [
+              16.48083,
+              48.177
+            ],
+            [
+              16.46667,
+              48.177
+            ],
+            [
+              16.46667,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R0C11",
+        "elevation_m": 152,
+        "river_elev_m": 159,
+        "dist_to_river_km": 0.18,
+        "hand_m": 0.05,
+        "area_km2": 1.402,
+        "depth_25yr_m": 2.06,
+        "depth_100yr_m": 3.46,
+        "depth_extreme_m": 4.97,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.165
+            ],
+            [
+              16.495,
+              48.165
+            ],
+            [
+              16.495,
+              48.177
+            ],
+            [
+              16.48083,
+              48.177
+            ],
+            [
+              16.48083,
+              48.165
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C0",
+        "elevation_m": 190,
+        "river_elev_m": 161,
+        "dist_to_river_km": 7.41,
+        "hand_m": 31.07,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.177
+            ],
+            [
+              16.33917,
+              48.177
+            ],
+            [
+              16.33917,
+              48.189
+            ],
+            [
+              16.325,
+              48.189
+            ],
+            [
+              16.325,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C1",
+        "elevation_m": 193,
+        "river_elev_m": 160,
+        "dist_to_river_km": 6.6,
+        "hand_m": 34.85,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.177
+            ],
+            [
+              16.35333,
+              48.177
+            ],
+            [
+              16.35333,
+              48.189
+            ],
+            [
+              16.33917,
+              48.189
+            ],
+            [
+              16.33917,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C2",
+        "elevation_m": 204,
+        "river_elev_m": 160,
+        "dist_to_river_km": 5.79,
+        "hand_m": 45.62,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.177
+            ],
+            [
+              16.3675,
+              48.177
+            ],
+            [
+              16.3675,
+              48.189
+            ],
+            [
+              16.35333,
+              48.189
+            ],
+            [
+              16.35333,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C3",
+        "elevation_m": 210,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.99,
+        "hand_m": 51.4,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.177
+            ],
+            [
+              16.38167,
+              48.177
+            ],
+            [
+              16.38167,
+              48.189
+            ],
+            [
+              16.3675,
+              48.189
+            ],
+            [
+              16.3675,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C4",
+        "elevation_m": 201,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.21,
+        "hand_m": 42.18,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.177
+            ],
+            [
+              16.39583,
+              48.177
+            ],
+            [
+              16.39583,
+              48.189
+            ],
+            [
+              16.38167,
+              48.189
+            ],
+            [
+              16.38167,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C5",
+        "elevation_m": 188,
+        "river_elev_m": 159,
+        "dist_to_river_km": 3.43,
+        "hand_m": 29.96,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.177
+            ],
+            [
+              16.41,
+              48.177
+            ],
+            [
+              16.41,
+              48.189
+            ],
+            [
+              16.39583,
+              48.189
+            ],
+            [
+              16.39583,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C6",
+        "elevation_m": 158,
+        "river_elev_m": 159,
+        "dist_to_river_km": 2.65,
+        "hand_m": 0.74,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.49,
+        "depth_100yr_m": 2.97,
+        "depth_extreme_m": 4.52,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.177
+            ],
+            [
+              16.42417,
+              48.177
+            ],
+            [
+              16.42417,
+              48.189
+            ],
+            [
+              16.41,
+              48.189
+            ],
+            [
+              16.41,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C7",
+        "elevation_m": 163,
+        "river_elev_m": 159,
+        "dist_to_river_km": 1.91,
+        "hand_m": 4.54,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.23,
+        "depth_extreme_m": 2.05,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.177
+            ],
+            [
+              16.43833,
+              48.177
+            ],
+            [
+              16.43833,
+              48.189
+            ],
+            [
+              16.42417,
+              48.189
+            ],
+            [
+              16.42417,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C8",
+        "elevation_m": 158,
+        "river_elev_m": 159,
+        "dist_to_river_km": 1.19,
+        "hand_m": 0.33,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.83,
+        "depth_100yr_m": 3.26,
+        "depth_extreme_m": 4.79,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.177
+            ],
+            [
+              16.4525,
+              48.177
+            ],
+            [
+              16.4525,
+              48.189
+            ],
+            [
+              16.43833,
+              48.189
+            ],
+            [
+              16.43833,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C9",
+        "elevation_m": 158,
+        "river_elev_m": 158,
+        "dist_to_river_km": 0.47,
+        "hand_m": 0.13,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.99,
+        "depth_100yr_m": 3.41,
+        "depth_extreme_m": 4.92,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.177
+            ],
+            [
+              16.46667,
+              48.177
+            ],
+            [
+              16.46667,
+              48.189
+            ],
+            [
+              16.4525,
+              48.189
+            ],
+            [
+              16.4525,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C10",
+        "elevation_m": 163,
+        "river_elev_m": 158,
+        "dist_to_river_km": 0.25,
+        "hand_m": 5.07,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.7,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.177
+            ],
+            [
+              16.48083,
+              48.177
+            ],
+            [
+              16.48083,
+              48.189
+            ],
+            [
+              16.46667,
+              48.189
+            ],
+            [
+              16.46667,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R1C11",
+        "elevation_m": 153,
+        "river_elev_m": 158,
+        "dist_to_river_km": 0.89,
+        "hand_m": 0.25,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.9,
+        "depth_100yr_m": 3.32,
+        "depth_extreme_m": 4.84,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.177
+            ],
+            [
+              16.495,
+              48.177
+            ],
+            [
+              16.495,
+              48.189
+            ],
+            [
+              16.48083,
+              48.189
+            ],
+            [
+              16.48083,
+              48.177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C0",
+        "elevation_m": 209,
+        "river_elev_m": 161,
+        "dist_to_river_km": 6.56,
+        "hand_m": 49.84,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.189
+            ],
+            [
+              16.33917,
+              48.189
+            ],
+            [
+              16.33917,
+              48.201
+            ],
+            [
+              16.325,
+              48.201
+            ],
+            [
+              16.325,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C1",
+        "elevation_m": 206,
+        "river_elev_m": 161,
+        "dist_to_river_km": 5.75,
+        "hand_m": 46.61,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.189
+            ],
+            [
+              16.35333,
+              48.189
+            ],
+            [
+              16.35333,
+              48.201
+            ],
+            [
+              16.33917,
+              48.201
+            ],
+            [
+              16.33917,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C2",
+        "elevation_m": 183,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.94,
+        "hand_m": 24.38,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.189
+            ],
+            [
+              16.3675,
+              48.189
+            ],
+            [
+              16.3675,
+              48.201
+            ],
+            [
+              16.35333,
+              48.201
+            ],
+            [
+              16.35333,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C3",
+        "elevation_m": 185,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.13,
+        "hand_m": 26.16,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.189
+            ],
+            [
+              16.38167,
+              48.189
+            ],
+            [
+              16.38167,
+              48.201
+            ],
+            [
+              16.3675,
+              48.201
+            ],
+            [
+              16.3675,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C4",
+        "elevation_m": 178,
+        "river_elev_m": 160,
+        "dist_to_river_km": 3.32,
+        "hand_m": 18.93,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.189
+            ],
+            [
+              16.39583,
+              48.189
+            ],
+            [
+              16.39583,
+              48.201
+            ],
+            [
+              16.38167,
+              48.201
+            ],
+            [
+              16.38167,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C5",
+        "elevation_m": 178,
+        "river_elev_m": 160,
+        "dist_to_river_km": 2.54,
+        "hand_m": 18.71,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.189
+            ],
+            [
+              16.41,
+              48.189
+            ],
+            [
+              16.41,
+              48.201
+            ],
+            [
+              16.39583,
+              48.201
+            ],
+            [
+              16.39583,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C6",
+        "elevation_m": 159,
+        "river_elev_m": 159,
+        "dist_to_river_km": 1.76,
+        "hand_m": 0.49,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.7,
+        "depth_100yr_m": 3.15,
+        "depth_extreme_m": 4.68,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.189
+            ],
+            [
+              16.42417,
+              48.189
+            ],
+            [
+              16.42417,
+              48.201
+            ],
+            [
+              16.41,
+              48.201
+            ],
+            [
+              16.41,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C7",
+        "elevation_m": 172,
+        "river_elev_m": 159,
+        "dist_to_river_km": 0.98,
+        "hand_m": 13.27,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.189
+            ],
+            [
+              16.43833,
+              48.189
+            ],
+            [
+              16.43833,
+              48.201
+            ],
+            [
+              16.42417,
+              48.201
+            ],
+            [
+              16.42417,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C8",
+        "elevation_m": 165,
+        "river_elev_m": 159,
+        "dist_to_river_km": 0.22,
+        "hand_m": 6.06,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.06,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.189
+            ],
+            [
+              16.4525,
+              48.189
+            ],
+            [
+              16.4525,
+              48.201
+            ],
+            [
+              16.43833,
+              48.201
+            ],
+            [
+              16.43833,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C9",
+        "elevation_m": 151,
+        "river_elev_m": 159,
+        "dist_to_river_km": 0.5,
+        "hand_m": 0.14,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.99,
+        "depth_100yr_m": 3.4,
+        "depth_extreme_m": 4.91,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.189
+            ],
+            [
+              16.46667,
+              48.189
+            ],
+            [
+              16.46667,
+              48.201
+            ],
+            [
+              16.4525,
+              48.201
+            ],
+            [
+              16.4525,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C10",
+        "elevation_m": 155,
+        "river_elev_m": 158,
+        "dist_to_river_km": 1.22,
+        "hand_m": 0.34,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.82,
+        "depth_100yr_m": 3.26,
+        "depth_extreme_m": 4.78,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.189
+            ],
+            [
+              16.48083,
+              48.189
+            ],
+            [
+              16.48083,
+              48.201
+            ],
+            [
+              16.46667,
+              48.201
+            ],
+            [
+              16.46667,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R2C11",
+        "elevation_m": 158,
+        "river_elev_m": 158,
+        "dist_to_river_km": 1.94,
+        "hand_m": 0.54,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.66,
+        "depth_100yr_m": 3.11,
+        "depth_extreme_m": 4.65,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.189
+            ],
+            [
+              16.495,
+              48.189
+            ],
+            [
+              16.495,
+              48.201
+            ],
+            [
+              16.48083,
+              48.201
+            ],
+            [
+              16.48083,
+              48.189
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C0",
+        "elevation_m": 216,
+        "river_elev_m": 161,
+        "dist_to_river_km": 5.73,
+        "hand_m": 56.6,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.201
+            ],
+            [
+              16.33917,
+              48.201
+            ],
+            [
+              16.33917,
+              48.213
+            ],
+            [
+              16.325,
+              48.213
+            ],
+            [
+              16.325,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C1",
+        "elevation_m": 210,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.91,
+        "hand_m": 50.37,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.201
+            ],
+            [
+              16.35333,
+              48.201
+            ],
+            [
+              16.35333,
+              48.213
+            ],
+            [
+              16.33917,
+              48.213
+            ],
+            [
+              16.33917,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C2",
+        "elevation_m": 181,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.09,
+        "hand_m": 21.14,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.201
+            ],
+            [
+              16.3675,
+              48.201
+            ],
+            [
+              16.3675,
+              48.213
+            ],
+            [
+              16.35333,
+              48.213
+            ],
+            [
+              16.35333,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C3",
+        "elevation_m": 188,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.28,
+        "hand_m": 27.92,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.201
+            ],
+            [
+              16.38167,
+              48.201
+            ],
+            [
+              16.38167,
+              48.213
+            ],
+            [
+              16.3675,
+              48.213
+            ],
+            [
+              16.3675,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C4",
+        "elevation_m": 180,
+        "river_elev_m": 160,
+        "dist_to_river_km": 2.47,
+        "hand_m": 20.69,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.201
+            ],
+            [
+              16.39583,
+              48.201
+            ],
+            [
+              16.39583,
+              48.213
+            ],
+            [
+              16.38167,
+              48.213
+            ],
+            [
+              16.38167,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C5",
+        "elevation_m": 159,
+        "river_elev_m": 160,
+        "dist_to_river_km": 1.66,
+        "hand_m": 0.46,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.72,
+        "depth_100yr_m": 3.17,
+        "depth_extreme_m": 4.7,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.201
+            ],
+            [
+              16.41,
+              48.201
+            ],
+            [
+              16.41,
+              48.213
+            ],
+            [
+              16.39583,
+              48.213
+            ],
+            [
+              16.39583,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C6",
+        "elevation_m": 161,
+        "river_elev_m": 160,
+        "dist_to_river_km": 0.87,
+        "hand_m": 1.24,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.08,
+        "depth_100yr_m": 2.61,
+        "depth_extreme_m": 4.19,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.201
+            ],
+            [
+              16.42417,
+              48.201
+            ],
+            [
+              16.42417,
+              48.213
+            ],
+            [
+              16.41,
+              48.213
+            ],
+            [
+              16.41,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C7",
+        "elevation_m": 161,
+        "river_elev_m": 160,
+        "dist_to_river_km": 0.09,
+        "hand_m": 1.02,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.26,
+        "depth_100yr_m": 2.77,
+        "depth_extreme_m": 4.34,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.201
+            ],
+            [
+              16.43833,
+              48.201
+            ],
+            [
+              16.43833,
+              48.213
+            ],
+            [
+              16.42417,
+              48.213
+            ],
+            [
+              16.42417,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C8",
+        "elevation_m": 158,
+        "river_elev_m": 159,
+        "dist_to_river_km": 0.69,
+        "hand_m": 0.19,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.94,
+        "depth_100yr_m": 3.36,
+        "depth_extreme_m": 4.88,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.201
+            ],
+            [
+              16.4525,
+              48.201
+            ],
+            [
+              16.4525,
+              48.213
+            ],
+            [
+              16.43833,
+              48.213
+            ],
+            [
+              16.43833,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C9",
+        "elevation_m": 157,
+        "river_elev_m": 159,
+        "dist_to_river_km": 1.47,
+        "hand_m": 0.41,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.76,
+        "depth_100yr_m": 3.2,
+        "depth_extreme_m": 4.73,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.201
+            ],
+            [
+              16.46667,
+              48.201
+            ],
+            [
+              16.46667,
+              48.213
+            ],
+            [
+              16.4525,
+              48.213
+            ],
+            [
+              16.4525,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C10",
+        "elevation_m": 160,
+        "river_elev_m": 159,
+        "dist_to_river_km": 2.19,
+        "hand_m": 1.61,
+        "area_km2": 1.401,
+        "depth_25yr_m": 0.78,
+        "depth_100yr_m": 2.34,
+        "depth_extreme_m": 3.95,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.201
+            ],
+            [
+              16.48083,
+              48.201
+            ],
+            [
+              16.48083,
+              48.213
+            ],
+            [
+              16.46667,
+              48.213
+            ],
+            [
+              16.46667,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R3C11",
+        "elevation_m": 158,
+        "river_elev_m": 158,
+        "dist_to_river_km": 2.91,
+        "hand_m": 0.82,
+        "area_km2": 1.401,
+        "depth_25yr_m": 1.43,
+        "depth_100yr_m": 2.91,
+        "depth_extreme_m": 4.47,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.201
+            ],
+            [
+              16.495,
+              48.201
+            ],
+            [
+              16.495,
+              48.213
+            ],
+            [
+              16.48083,
+              48.213
+            ],
+            [
+              16.48083,
+              48.201
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C0",
+        "elevation_m": 206,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.9,
+        "hand_m": 46.37,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.213
+            ],
+            [
+              16.33917,
+              48.213
+            ],
+            [
+              16.33917,
+              48.225
+            ],
+            [
+              16.325,
+              48.225
+            ],
+            [
+              16.325,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C1",
+        "elevation_m": 202,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.08,
+        "hand_m": 42.14,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.213
+            ],
+            [
+              16.35333,
+              48.213
+            ],
+            [
+              16.35333,
+              48.225
+            ],
+            [
+              16.33917,
+              48.225
+            ],
+            [
+              16.33917,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C2",
+        "elevation_m": 180,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.25,
+        "hand_m": 19.91,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.213
+            ],
+            [
+              16.3675,
+              48.213
+            ],
+            [
+              16.3675,
+              48.225
+            ],
+            [
+              16.35333,
+              48.225
+            ],
+            [
+              16.35333,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C3",
+        "elevation_m": 176,
+        "river_elev_m": 161,
+        "dist_to_river_km": 2.43,
+        "hand_m": 15.68,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.213
+            ],
+            [
+              16.38167,
+              48.213
+            ],
+            [
+              16.38167,
+              48.225
+            ],
+            [
+              16.3675,
+              48.225
+            ],
+            [
+              16.3675,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C4",
+        "elevation_m": 168,
+        "river_elev_m": 161,
+        "dist_to_river_km": 1.62,
+        "hand_m": 7.45,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.16,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.213
+            ],
+            [
+              16.39583,
+              48.213
+            ],
+            [
+              16.39583,
+              48.225
+            ],
+            [
+              16.38167,
+              48.225
+            ],
+            [
+              16.38167,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C5",
+        "elevation_m": 170,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.81,
+        "hand_m": 9.23,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.213
+            ],
+            [
+              16.41,
+              48.213
+            ],
+            [
+              16.41,
+              48.225
+            ],
+            [
+              16.39583,
+              48.225
+            ],
+            [
+              16.39583,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C6",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 0,
+        "hand_m": 0,
+        "area_km2": 1.4,
+        "depth_25yr_m": 2.1,
+        "depth_100yr_m": 3.5,
+        "depth_extreme_m": 5,
+        "hazard_100yr": "Severe"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.213
+            ],
+            [
+              16.42417,
+              48.213
+            ],
+            [
+              16.42417,
+              48.225
+            ],
+            [
+              16.41,
+              48.225
+            ],
+            [
+              16.41,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C7",
+        "elevation_m": 152,
+        "river_elev_m": 160,
+        "dist_to_river_km": 0.81,
+        "hand_m": 0.23,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.91,
+        "depth_100yr_m": 3.33,
+        "depth_extreme_m": 4.85,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.213
+            ],
+            [
+              16.43833,
+              48.213
+            ],
+            [
+              16.43833,
+              48.225
+            ],
+            [
+              16.42417,
+              48.225
+            ],
+            [
+              16.42417,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C8",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 1.59,
+        "hand_m": 0.44,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.74,
+        "depth_100yr_m": 3.18,
+        "depth_extreme_m": 4.71,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.213
+            ],
+            [
+              16.4525,
+              48.213
+            ],
+            [
+              16.4525,
+              48.225
+            ],
+            [
+              16.43833,
+              48.225
+            ],
+            [
+              16.43833,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C9",
+        "elevation_m": 159,
+        "river_elev_m": 159,
+        "dist_to_river_km": 2.37,
+        "hand_m": 0.66,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.56,
+        "depth_100yr_m": 3.02,
+        "depth_extreme_m": 4.57,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.213
+            ],
+            [
+              16.46667,
+              48.213
+            ],
+            [
+              16.46667,
+              48.225
+            ],
+            [
+              16.4525,
+              48.225
+            ],
+            [
+              16.4525,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C10",
+        "elevation_m": 159,
+        "river_elev_m": 159,
+        "dist_to_river_km": 3.15,
+        "hand_m": 0.88,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.38,
+        "depth_100yr_m": 2.87,
+        "depth_extreme_m": 4.43,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.213
+            ],
+            [
+              16.48083,
+              48.213
+            ],
+            [
+              16.48083,
+              48.225
+            ],
+            [
+              16.46667,
+              48.225
+            ],
+            [
+              16.46667,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R4C11",
+        "elevation_m": 160,
+        "river_elev_m": 159,
+        "dist_to_river_km": 3.88,
+        "hand_m": 2.09,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.39,
+        "depth_100yr_m": 2,
+        "depth_extreme_m": 3.64,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.213
+            ],
+            [
+              16.495,
+              48.213
+            ],
+            [
+              16.495,
+              48.225
+            ],
+            [
+              16.48083,
+              48.225
+            ],
+            [
+              16.48083,
+              48.213
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C0",
+        "elevation_m": 234,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.06,
+        "hand_m": 74.14,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.225
+            ],
+            [
+              16.33917,
+              48.225
+            ],
+            [
+              16.33917,
+              48.237
+            ],
+            [
+              16.325,
+              48.237
+            ],
+            [
+              16.325,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C1",
+        "elevation_m": 201,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.25,
+        "hand_m": 40.91,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.225
+            ],
+            [
+              16.35333,
+              48.225
+            ],
+            [
+              16.35333,
+              48.237
+            ],
+            [
+              16.33917,
+              48.237
+            ],
+            [
+              16.33917,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C2",
+        "elevation_m": 179,
+        "river_elev_m": 161,
+        "dist_to_river_km": 2.43,
+        "hand_m": 18.68,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.225
+            ],
+            [
+              16.3675,
+              48.225
+            ],
+            [
+              16.3675,
+              48.237
+            ],
+            [
+              16.35333,
+              48.237
+            ],
+            [
+              16.35333,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C3",
+        "elevation_m": 172,
+        "river_elev_m": 161,
+        "dist_to_river_km": 1.6,
+        "hand_m": 11.45,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.225
+            ],
+            [
+              16.38167,
+              48.225
+            ],
+            [
+              16.38167,
+              48.237
+            ],
+            [
+              16.3675,
+              48.237
+            ],
+            [
+              16.3675,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C4",
+        "elevation_m": 169,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.78,
+        "hand_m": 8.22,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.225
+            ],
+            [
+              16.39583,
+              48.225
+            ],
+            [
+              16.39583,
+              48.237
+            ],
+            [
+              16.38167,
+              48.237
+            ],
+            [
+              16.38167,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C5",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.04,
+        "hand_m": 0.01,
+        "area_km2": 1.4,
+        "depth_25yr_m": 2.09,
+        "depth_100yr_m": 3.49,
+        "depth_extreme_m": 4.99,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.225
+            ],
+            [
+              16.41,
+              48.225
+            ],
+            [
+              16.41,
+              48.237
+            ],
+            [
+              16.39583,
+              48.237
+            ],
+            [
+              16.39583,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C6",
+        "elevation_m": 169,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.85,
+        "hand_m": 8.24,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.225
+            ],
+            [
+              16.42417,
+              48.225
+            ],
+            [
+              16.42417,
+              48.237
+            ],
+            [
+              16.41,
+              48.237
+            ],
+            [
+              16.41,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C7",
+        "elevation_m": 162,
+        "river_elev_m": 160,
+        "dist_to_river_km": 1.66,
+        "hand_m": 2.46,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.08,
+        "depth_100yr_m": 1.73,
+        "depth_extreme_m": 3.4,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.225
+            ],
+            [
+              16.43833,
+              48.225
+            ],
+            [
+              16.43833,
+              48.237
+            ],
+            [
+              16.42417,
+              48.237
+            ],
+            [
+              16.42417,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C8",
+        "elevation_m": 161,
+        "river_elev_m": 160,
+        "dist_to_river_km": 2.47,
+        "hand_m": 1.69,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.71,
+        "depth_100yr_m": 2.28,
+        "depth_extreme_m": 3.9,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.225
+            ],
+            [
+              16.4525,
+              48.225
+            ],
+            [
+              16.4525,
+              48.237
+            ],
+            [
+              16.43833,
+              48.237
+            ],
+            [
+              16.43833,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C9",
+        "elevation_m": 163,
+        "river_elev_m": 160,
+        "dist_to_river_km": 3.26,
+        "hand_m": 3.91,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.68,
+        "depth_extreme_m": 2.46,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.225
+            ],
+            [
+              16.46667,
+              48.225
+            ],
+            [
+              16.46667,
+              48.237
+            ],
+            [
+              16.4525,
+              48.237
+            ],
+            [
+              16.4525,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C10",
+        "elevation_m": 158,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.04,
+        "hand_m": 1.13,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.17,
+        "depth_100yr_m": 2.69,
+        "depth_extreme_m": 4.27,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.225
+            ],
+            [
+              16.48083,
+              48.225
+            ],
+            [
+              16.48083,
+              48.237
+            ],
+            [
+              16.46667,
+              48.237
+            ],
+            [
+              16.46667,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R5C11",
+        "elevation_m": 160,
+        "river_elev_m": 159,
+        "dist_to_river_km": 4.82,
+        "hand_m": 2.35,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.17,
+        "depth_100yr_m": 1.81,
+        "depth_extreme_m": 3.47,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.225
+            ],
+            [
+              16.495,
+              48.225
+            ],
+            [
+              16.495,
+              48.237
+            ],
+            [
+              16.48083,
+              48.237
+            ],
+            [
+              16.48083,
+              48.225
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C0",
+        "elevation_m": 224,
+        "river_elev_m": 189,
+        "dist_to_river_km": 3.22,
+        "hand_m": 35.9,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.237
+            ],
+            [
+              16.33917,
+              48.237
+            ],
+            [
+              16.33917,
+              48.249
+            ],
+            [
+              16.325,
+              48.249
+            ],
+            [
+              16.325,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C1",
+        "elevation_m": 194,
+        "river_elev_m": 189,
+        "dist_to_river_km": 2.41,
+        "hand_m": 5.67,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.31,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.237
+            ],
+            [
+              16.35333,
+              48.237
+            ],
+            [
+              16.35333,
+              48.249
+            ],
+            [
+              16.33917,
+              48.249
+            ],
+            [
+              16.33917,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C2",
+        "elevation_m": 181,
+        "river_elev_m": 161,
+        "dist_to_river_km": 1.59,
+        "hand_m": 20.45,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.237
+            ],
+            [
+              16.3675,
+              48.237
+            ],
+            [
+              16.3675,
+              48.249
+            ],
+            [
+              16.35333,
+              48.249
+            ],
+            [
+              16.35333,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C3",
+        "elevation_m": 175,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.78,
+        "hand_m": 14.22,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.237
+            ],
+            [
+              16.38167,
+              48.237
+            ],
+            [
+              16.38167,
+              48.249
+            ],
+            [
+              16.3675,
+              48.249
+            ],
+            [
+              16.3675,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C4",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.05,
+        "hand_m": 0.01,
+        "area_km2": 1.4,
+        "depth_25yr_m": 2.09,
+        "depth_100yr_m": 3.49,
+        "depth_extreme_m": 4.99,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.237
+            ],
+            [
+              16.39583,
+              48.237
+            ],
+            [
+              16.39583,
+              48.249
+            ],
+            [
+              16.38167,
+              48.249
+            ],
+            [
+              16.38167,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C5",
+        "elevation_m": 165,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.87,
+        "hand_m": 4.24,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.45,
+        "depth_extreme_m": 2.24,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.237
+            ],
+            [
+              16.41,
+              48.237
+            ],
+            [
+              16.41,
+              48.249
+            ],
+            [
+              16.39583,
+              48.249
+            ],
+            [
+              16.39583,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C6",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 1.69,
+        "hand_m": 0.47,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.71,
+        "depth_100yr_m": 3.16,
+        "depth_extreme_m": 4.69,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.237
+            ],
+            [
+              16.42417,
+              48.237
+            ],
+            [
+              16.42417,
+              48.249
+            ],
+            [
+              16.41,
+              48.249
+            ],
+            [
+              16.41,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C7",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 2.51,
+        "hand_m": 0.7,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.53,
+        "depth_100yr_m": 3,
+        "depth_extreme_m": 4.55,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.237
+            ],
+            [
+              16.43833,
+              48.237
+            ],
+            [
+              16.43833,
+              48.249
+            ],
+            [
+              16.42417,
+              48.249
+            ],
+            [
+              16.42417,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C8",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.32,
+        "hand_m": 0.93,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.34,
+        "depth_100yr_m": 2.83,
+        "depth_extreme_m": 4.4,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.237
+            ],
+            [
+              16.4525,
+              48.237
+            ],
+            [
+              16.4525,
+              48.249
+            ],
+            [
+              16.43833,
+              48.249
+            ],
+            [
+              16.43833,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C9",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.13,
+        "hand_m": 1.16,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.15,
+        "depth_100yr_m": 2.66,
+        "depth_extreme_m": 4.25,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.237
+            ],
+            [
+              16.46667,
+              48.237
+            ],
+            [
+              16.46667,
+              48.249
+            ],
+            [
+              16.4525,
+              48.249
+            ],
+            [
+              16.4525,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C10",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 4.93,
+        "hand_m": 1.38,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.97,
+        "depth_100yr_m": 2.51,
+        "depth_extreme_m": 4.1,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.237
+            ],
+            [
+              16.48083,
+              48.237
+            ],
+            [
+              16.48083,
+              48.249
+            ],
+            [
+              16.46667,
+              48.249
+            ],
+            [
+              16.46667,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R6C11",
+        "elevation_m": 158,
+        "river_elev_m": 160,
+        "dist_to_river_km": 5.71,
+        "hand_m": 1.6,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.79,
+        "depth_100yr_m": 2.35,
+        "depth_extreme_m": 3.96,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.237
+            ],
+            [
+              16.495,
+              48.237
+            ],
+            [
+              16.495,
+              48.249
+            ],
+            [
+              16.48083,
+              48.249
+            ],
+            [
+              16.48083,
+              48.237
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C0",
+        "elevation_m": 280,
+        "river_elev_m": 189,
+        "dist_to_river_km": 2.3,
+        "hand_m": 91.64,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.249
+            ],
+            [
+              16.33917,
+              48.249
+            ],
+            [
+              16.33917,
+              48.261
+            ],
+            [
+              16.325,
+              48.261
+            ],
+            [
+              16.325,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C1",
+        "elevation_m": 219,
+        "river_elev_m": 189,
+        "dist_to_river_km": 1.54,
+        "hand_m": 30.43,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.249
+            ],
+            [
+              16.35333,
+              48.249
+            ],
+            [
+              16.35333,
+              48.261
+            ],
+            [
+              16.33917,
+              48.261
+            ],
+            [
+              16.33917,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C2",
+        "elevation_m": 188,
+        "river_elev_m": 189,
+        "dist_to_river_km": 0.75,
+        "hand_m": 0.21,
+        "area_km2": 1.4,
+        "depth_25yr_m": 1.93,
+        "depth_100yr_m": 3.35,
+        "depth_extreme_m": 4.86,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.249
+            ],
+            [
+              16.3675,
+              48.249
+            ],
+            [
+              16.3675,
+              48.261
+            ],
+            [
+              16.35333,
+              48.261
+            ],
+            [
+              16.35333,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C3",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.06,
+        "hand_m": 0.02,
+        "area_km2": 1.4,
+        "depth_25yr_m": 2.08,
+        "depth_100yr_m": 3.49,
+        "depth_extreme_m": 4.99,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.249
+            ],
+            [
+              16.38167,
+              48.249
+            ],
+            [
+              16.38167,
+              48.261
+            ],
+            [
+              16.3675,
+              48.261
+            ],
+            [
+              16.3675,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C4",
+        "elevation_m": 168,
+        "river_elev_m": 161,
+        "dist_to_river_km": 0.88,
+        "hand_m": 7.25,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0.29,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.249
+            ],
+            [
+              16.39583,
+              48.249
+            ],
+            [
+              16.39583,
+              48.261
+            ],
+            [
+              16.38167,
+              48.261
+            ],
+            [
+              16.38167,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C5",
+        "elevation_m": 169,
+        "river_elev_m": 161,
+        "dist_to_river_km": 1.7,
+        "hand_m": 8.48,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.249
+            ],
+            [
+              16.41,
+              48.249
+            ],
+            [
+              16.41,
+              48.261
+            ],
+            [
+              16.39583,
+              48.261
+            ],
+            [
+              16.39583,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C6",
+        "elevation_m": 162,
+        "river_elev_m": 161,
+        "dist_to_river_km": 2.52,
+        "hand_m": 1.71,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.7,
+        "depth_100yr_m": 2.27,
+        "depth_extreme_m": 3.89,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.249
+            ],
+            [
+              16.42417,
+              48.249
+            ],
+            [
+              16.42417,
+              48.261
+            ],
+            [
+              16.41,
+              48.261
+            ],
+            [
+              16.41,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C7",
+        "elevation_m": 164,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.34,
+        "hand_m": 3.94,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.66,
+        "depth_extreme_m": 2.44,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.249
+            ],
+            [
+              16.43833,
+              48.249
+            ],
+            [
+              16.43833,
+              48.261
+            ],
+            [
+              16.42417,
+              48.261
+            ],
+            [
+              16.42417,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C8",
+        "elevation_m": 162,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.16,
+        "hand_m": 2.17,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.32,
+        "depth_100yr_m": 1.94,
+        "depth_extreme_m": 3.59,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.249
+            ],
+            [
+              16.4525,
+              48.249
+            ],
+            [
+              16.4525,
+              48.261
+            ],
+            [
+              16.43833,
+              48.261
+            ],
+            [
+              16.43833,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C9",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.98,
+        "hand_m": 1.39,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.96,
+        "depth_100yr_m": 2.5,
+        "depth_extreme_m": 4.1,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.249
+            ],
+            [
+              16.46667,
+              48.249
+            ],
+            [
+              16.46667,
+              48.261
+            ],
+            [
+              16.4525,
+              48.261
+            ],
+            [
+              16.4525,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C10",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 5.79,
+        "hand_m": 1.62,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.77,
+        "depth_100yr_m": 2.33,
+        "depth_extreme_m": 3.95,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.249
+            ],
+            [
+              16.48083,
+              48.249
+            ],
+            [
+              16.48083,
+              48.261
+            ],
+            [
+              16.46667,
+              48.261
+            ],
+            [
+              16.46667,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R7C11",
+        "elevation_m": 160,
+        "river_elev_m": 160,
+        "dist_to_river_km": 6.6,
+        "hand_m": 1.85,
+        "area_km2": 1.4,
+        "depth_25yr_m": 0.58,
+        "depth_100yr_m": 2.17,
+        "depth_extreme_m": 3.8,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.249
+            ],
+            [
+              16.495,
+              48.249
+            ],
+            [
+              16.495,
+              48.261
+            ],
+            [
+              16.48083,
+              48.261
+            ],
+            [
+              16.48083,
+              48.249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C0",
+        "elevation_m": 332,
+        "river_elev_m": 355,
+        "dist_to_river_km": 1.38,
+        "hand_m": 0.39,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.78,
+        "depth_100yr_m": 3.22,
+        "depth_extreme_m": 4.75,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.261
+            ],
+            [
+              16.33917,
+              48.261
+            ],
+            [
+              16.33917,
+              48.273
+            ],
+            [
+              16.325,
+              48.273
+            ],
+            [
+              16.325,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C1",
+        "elevation_m": 336,
+        "river_elev_m": 355,
+        "dist_to_river_km": 0.62,
+        "hand_m": 0.17,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.96,
+        "depth_100yr_m": 3.38,
+        "depth_extreme_m": 4.89,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.261
+            ],
+            [
+              16.35333,
+              48.261
+            ],
+            [
+              16.35333,
+              48.273
+            ],
+            [
+              16.33917,
+              48.273
+            ],
+            [
+              16.33917,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C2",
+        "elevation_m": 233,
+        "river_elev_m": 189,
+        "dist_to_river_km": 0.14,
+        "hand_m": 44.04,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.261
+            ],
+            [
+              16.3675,
+              48.261
+            ],
+            [
+              16.3675,
+              48.273
+            ],
+            [
+              16.35333,
+              48.273
+            ],
+            [
+              16.35333,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C3",
+        "elevation_m": 156,
+        "river_elev_m": 189,
+        "dist_to_river_km": 0.9,
+        "hand_m": 0.25,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.9,
+        "depth_100yr_m": 3.32,
+        "depth_extreme_m": 4.84,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.261
+            ],
+            [
+              16.38167,
+              48.261
+            ],
+            [
+              16.38167,
+              48.273
+            ],
+            [
+              16.3675,
+              48.273
+            ],
+            [
+              16.3675,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C4",
+        "elevation_m": 169,
+        "river_elev_m": 189,
+        "dist_to_river_km": 1.72,
+        "hand_m": 0.48,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.71,
+        "depth_100yr_m": 3.15,
+        "depth_extreme_m": 4.69,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.261
+            ],
+            [
+              16.39583,
+              48.261
+            ],
+            [
+              16.39583,
+              48.273
+            ],
+            [
+              16.38167,
+              48.273
+            ],
+            [
+              16.38167,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C5",
+        "elevation_m": 165,
+        "river_elev_m": 161,
+        "dist_to_river_km": 2.53,
+        "hand_m": 4.71,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.11,
+        "depth_extreme_m": 1.94,
+        "hazard_100yr": "Low"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.261
+            ],
+            [
+              16.41,
+              48.261
+            ],
+            [
+              16.41,
+              48.273
+            ],
+            [
+              16.39583,
+              48.273
+            ],
+            [
+              16.39583,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C6",
+        "elevation_m": 162,
+        "river_elev_m": 161,
+        "dist_to_river_km": 3.35,
+        "hand_m": 1.94,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.51,
+        "depth_100yr_m": 2.1,
+        "depth_extreme_m": 3.74,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.261
+            ],
+            [
+              16.42417,
+              48.261
+            ],
+            [
+              16.42417,
+              48.273
+            ],
+            [
+              16.41,
+              48.273
+            ],
+            [
+              16.41,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C7",
+        "elevation_m": 165,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.17,
+        "hand_m": 5.17,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.64,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.261
+            ],
+            [
+              16.43833,
+              48.261
+            ],
+            [
+              16.43833,
+              48.273
+            ],
+            [
+              16.42417,
+              48.273
+            ],
+            [
+              16.42417,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C8",
+        "elevation_m": 165,
+        "river_elev_m": 161,
+        "dist_to_river_km": 4.99,
+        "hand_m": 5.4,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.49,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.261
+            ],
+            [
+              16.4525,
+              48.261
+            ],
+            [
+              16.4525,
+              48.273
+            ],
+            [
+              16.43833,
+              48.273
+            ],
+            [
+              16.43833,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C9",
+        "elevation_m": 161,
+        "river_elev_m": 161,
+        "dist_to_river_km": 5.82,
+        "hand_m": 1.63,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.76,
+        "depth_100yr_m": 2.33,
+        "depth_extreme_m": 3.94,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.261
+            ],
+            [
+              16.46667,
+              48.261
+            ],
+            [
+              16.46667,
+              48.273
+            ],
+            [
+              16.4525,
+              48.273
+            ],
+            [
+              16.4525,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C10",
+        "elevation_m": 159,
+        "river_elev_m": 161,
+        "dist_to_river_km": 6.63,
+        "hand_m": 1.86,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.57,
+        "depth_100yr_m": 2.16,
+        "depth_extreme_m": 3.79,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.261
+            ],
+            [
+              16.48083,
+              48.261
+            ],
+            [
+              16.48083,
+              48.273
+            ],
+            [
+              16.46667,
+              48.273
+            ],
+            [
+              16.46667,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R8C11",
+        "elevation_m": 159,
+        "river_elev_m": 161,
+        "dist_to_river_km": 7.44,
+        "hand_m": 2.08,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.39,
+        "depth_100yr_m": 2,
+        "depth_extreme_m": 3.65,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.261
+            ],
+            [
+              16.495,
+              48.261
+            ],
+            [
+              16.495,
+              48.273
+            ],
+            [
+              16.48083,
+              48.273
+            ],
+            [
+              16.48083,
+              48.261
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C0",
+        "elevation_m": 457,
+        "river_elev_m": 355,
+        "dist_to_river_km": 0.74,
+        "hand_m": 102.21,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.325,
+              48.273
+            ],
+            [
+              16.33917,
+              48.273
+            ],
+            [
+              16.33917,
+              48.285
+            ],
+            [
+              16.325,
+              48.285
+            ],
+            [
+              16.325,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C1",
+        "elevation_m": 380,
+        "river_elev_m": 355,
+        "dist_to_river_km": 0.3,
+        "hand_m": 25.09,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 0,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.33917,
+              48.273
+            ],
+            [
+              16.35333,
+              48.273
+            ],
+            [
+              16.35333,
+              48.285
+            ],
+            [
+              16.33917,
+              48.285
+            ],
+            [
+              16.33917,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C2",
+        "elevation_m": 167,
+        "river_elev_m": 355,
+        "dist_to_river_km": 1.06,
+        "hand_m": 0.3,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.85,
+        "depth_100yr_m": 3.28,
+        "depth_extreme_m": 4.81,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.35333,
+              48.273
+            ],
+            [
+              16.3675,
+              48.273
+            ],
+            [
+              16.3675,
+              48.285
+            ],
+            [
+              16.35333,
+              48.285
+            ],
+            [
+              16.35333,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C3",
+        "elevation_m": 162,
+        "river_elev_m": 189,
+        "dist_to_river_km": 1.82,
+        "hand_m": 0.51,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.68,
+        "depth_100yr_m": 3.13,
+        "depth_extreme_m": 4.67,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.3675,
+              48.273
+            ],
+            [
+              16.38167,
+              48.273
+            ],
+            [
+              16.38167,
+              48.285
+            ],
+            [
+              16.3675,
+              48.285
+            ],
+            [
+              16.3675,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C4",
+        "elevation_m": 166,
+        "river_elev_m": 189,
+        "dist_to_river_km": 2.58,
+        "hand_m": 0.72,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.51,
+        "depth_100yr_m": 2.98,
+        "depth_extreme_m": 4.53,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.38167,
+              48.273
+            ],
+            [
+              16.39583,
+              48.273
+            ],
+            [
+              16.39583,
+              48.285
+            ],
+            [
+              16.38167,
+              48.285
+            ],
+            [
+              16.38167,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C5",
+        "elevation_m": 164,
+        "river_elev_m": 189,
+        "dist_to_river_km": 3.37,
+        "hand_m": 0.94,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.33,
+        "depth_100yr_m": 2.82,
+        "depth_extreme_m": 4.39,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.39583,
+              48.273
+            ],
+            [
+              16.41,
+              48.273
+            ],
+            [
+              16.41,
+              48.285
+            ],
+            [
+              16.39583,
+              48.285
+            ],
+            [
+              16.39583,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C6",
+        "elevation_m": 164,
+        "river_elev_m": 189,
+        "dist_to_river_km": 4.19,
+        "hand_m": 1.17,
+        "area_km2": 1.399,
+        "depth_25yr_m": 1.14,
+        "depth_100yr_m": 2.66,
+        "depth_extreme_m": 4.24,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.41,
+              48.273
+            ],
+            [
+              16.42417,
+              48.273
+            ],
+            [
+              16.42417,
+              48.285
+            ],
+            [
+              16.41,
+              48.285
+            ],
+            [
+              16.41,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C7",
+        "elevation_m": 162,
+        "river_elev_m": 161,
+        "dist_to_river_km": 5,
+        "hand_m": 2.4,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.13,
+        "depth_100yr_m": 1.77,
+        "depth_extreme_m": 3.44,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.42417,
+              48.273
+            ],
+            [
+              16.43833,
+              48.273
+            ],
+            [
+              16.43833,
+              48.285
+            ],
+            [
+              16.42417,
+              48.285
+            ],
+            [
+              16.42417,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C8",
+        "elevation_m": 163,
+        "river_elev_m": 161,
+        "dist_to_river_km": 5.82,
+        "hand_m": 3.63,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0.89,
+        "depth_extreme_m": 2.64,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.43833,
+              48.273
+            ],
+            [
+              16.4525,
+              48.273
+            ],
+            [
+              16.4525,
+              48.285
+            ],
+            [
+              16.43833,
+              48.285
+            ],
+            [
+              16.43833,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C9",
+        "elevation_m": 165,
+        "river_elev_m": 161,
+        "dist_to_river_km": 6.64,
+        "hand_m": 5.86,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0,
+        "depth_100yr_m": 0,
+        "depth_extreme_m": 1.19,
+        "hazard_100yr": "Dry"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.4525,
+              48.273
+            ],
+            [
+              16.46667,
+              48.273
+            ],
+            [
+              16.46667,
+              48.285
+            ],
+            [
+              16.4525,
+              48.285
+            ],
+            [
+              16.4525,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C10",
+        "elevation_m": 158,
+        "river_elev_m": 161,
+        "dist_to_river_km": 7.47,
+        "hand_m": 2.09,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.39,
+        "depth_100yr_m": 2,
+        "depth_extreme_m": 3.64,
+        "hazard_100yr": "High"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.46667,
+              48.273
+            ],
+            [
+              16.48083,
+              48.273
+            ],
+            [
+              16.48083,
+              48.285
+            ],
+            [
+              16.46667,
+              48.285
+            ],
+            [
+              16.46667,
+              48.273
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "cell_id": "DA-R9C11",
+        "elevation_m": 159,
+        "river_elev_m": 161,
+        "dist_to_river_km": 8.29,
+        "hand_m": 2.32,
+        "area_km2": 1.399,
+        "depth_25yr_m": 0.2,
+        "depth_100yr_m": 1.83,
+        "depth_extreme_m": 3.49,
+        "hazard_100yr": "Moderate"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              16.48083,
+              48.273
+            ],
+            [
+              16.495,
+              48.273
+            ],
+            [
+              16.495,
+              48.285
+            ],
+            [
+              16.48083,
+              48.285
+            ],
+            [
+              16.48083,
+              48.273
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

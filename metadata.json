@@ -1,0 +1,6 @@
+{
+  "name": "BasinWatch — Flood Mapping & Hydrology Explorer",
+  "description": "Interactive GIS flood mapping, river discharge monitoring, downloadable GeoJSON/CSV datasets, and full processing logs for river basin flood analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

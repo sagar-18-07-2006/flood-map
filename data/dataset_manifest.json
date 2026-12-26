@@ -1,0 +1,139 @@
+{
+  "generatedAt": "2026-12-26T15:35:11.342Z",
+  "pipeline": "scripts/build-datasets.mjs",
+  "basinsCount": 4,
+  "totalElevationSamples": 480,
+  "totalHydrologyRecords": 84,
+  "files": [
+    {
+      "path": "data/basins_summary.json",
+      "filename": "basins_summary.json",
+      "category": "data",
+      "format": "JSON",
+      "sizeBytes": 55064,
+      "records": 4,
+      "crs": "Tabular/JSON",
+      "sha256": "f74ff1c1b9fc33ce13e24239b2582ed4f8fa747b0ea8aa62c52244764f3dfbbb"
+    },
+    {
+      "path": "data/brahmaputra-guwahati_flood_zones.geojson",
+      "filename": "brahmaputra-guwahati_flood_zones.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 106325,
+      "records": 120,
+      "crs": "EPSG:4326",
+      "sha256": "68ac4993bb83d53ac606de45d07beca767019c6bba293709090a17a012d74c33"
+    },
+    {
+      "path": "data/buffalo-bayou-houston_flood_zones.geojson",
+      "filename": "buffalo-bayou-houston_flood_zones.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 107006,
+      "records": 120,
+      "crs": "EPSG:4326",
+      "sha256": "0266755735af8fac85b4e4c952e24382f6b3608bdaf42b9c7954fb22c9e56dfa"
+    },
+    {
+      "path": "data/danube-vienna_flood_zones.geojson",
+      "filename": "danube-vienna_flood_zones.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 105774,
+      "records": 120,
+      "crs": "EPSG:4326",
+      "sha256": "f4d40b8156f48e57ef6218ccdaceeaf47a03c1806cc16f9e14498e736cc5bd70"
+    },
+    {
+      "path": "data/elevation_grid_samples.csv",
+      "filename": "elevation_grid_samples.csv",
+      "category": "data",
+      "format": "CSV",
+      "sizeBytes": 38485,
+      "records": 480,
+      "crs": "EPSG:4326",
+      "sha256": "08469ad5448877bebe40092db89c847cd4ae365385a05e079c4e3431821f0750"
+    },
+    {
+      "path": "data/evacuation_shelters.geojson",
+      "filename": "evacuation_shelters.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 5935,
+      "records": 13,
+      "crs": "EPSG:4326",
+      "sha256": "2853eb233e923f92debfa48ab5ec5b743d5d2f36a3316fdc2256f10b6668e0fb"
+    },
+    {
+      "path": "data/gauge_stations.csv",
+      "filename": "gauge_stations.csv",
+      "category": "data",
+      "format": "CSV",
+      "sizeBytes": 1558,
+      "records": 14,
+      "crs": "EPSG:4326",
+      "sha256": "5cda46d80de4ab1717ea9deac58be31e45b88dd83374f9aa6fc789fe5888db6f"
+    },
+    {
+      "path": "data/hydrology_timeseries.csv",
+      "filename": "hydrology_timeseries.csv",
+      "category": "data",
+      "format": "CSV",
+      "sizeBytes": 7078,
+      "records": 84,
+      "crs": "Tabular/JSON",
+      "sha256": "56ed3defb3d5b50bb7c3c13c92a5d3cf271d683f7b0a901322933dbd6ba11101"
+    },
+    {
+      "path": "data/land_cover_exposure.csv",
+      "filename": "land_cover_exposure.csv",
+      "category": "data",
+      "format": "CSV",
+      "sizeBytes": 1794,
+      "records": 20,
+      "crs": "Tabular/JSON",
+      "sha256": "8a1bbe6eaf7ec394793b3105531cf3b5fa04912eef95f05da09232d944c5c930"
+    },
+    {
+      "path": "data/river_networks.geojson",
+      "filename": "river_networks.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 4057,
+      "records": 4,
+      "crs": "EPSG:4326",
+      "sha256": "3538c14455ffe0cfd4cfb2d1d2e20b86c0befe4fbb312bc330c5f1d06676f229"
+    },
+    {
+      "path": "data/yamuna-delhi_flood_zones.geojson",
+      "filename": "yamuna-delhi_flood_zones.geojson",
+      "category": "data",
+      "format": "GEOJSON",
+      "sizeBytes": 104960,
+      "records": 120,
+      "crs": "EPSG:4326",
+      "sha256": "e36e5eaf454430c03005745c4ae124793ab2d8ea81171b3652c8b0dfacd8d051"
+    },
+    {
+      "path": "docs/METHODOLOGY.md",
+      "filename": "METHODOLOGY.md",
+      "category": "docs",
+      "format": "MD",
+      "sizeBytes": 2005,
+      "records": 29,
+      "crs": "Documentation",
+      "sha256": "f5ac6f77c38643c524a07e1ec42988d64362ca5093bc78c74c4eb27c7553243e"
+    },
+    {
+      "path": "docs/README_DEMO.md",
+      "filename": "README_DEMO.md",
+      "category": "docs",
+      "format": "MD",
+      "sizeBytes": 2066,
+      "records": 25,
+      "crs": "Documentation",
+      "sha256": "b27dfd83e977e0312a26d10e8c7b60df5804a3c66697c992d1677de790dc0bea"
+    }
+  ]
+}

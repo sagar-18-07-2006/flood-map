@@ -1,0 +1,15 @@
+basin_id,station_id,name,type,lat,lng,elevation_m,warning_level_m,danger_level_m,latest_discharge_m3s,peak_21d_discharge_m3s
+yamuna-delhi,YM-01,Wazirabad Barrage Gauge,Barrage,28.7155,77.2308,214,207,208.5,196.7,199.91
+yamuna-delhi,YM-02,Old Railway Bridge (Loha Pul),Primary Gauge,28.6626,77.2494,205,204.5,205.33,196.7,199.91
+yamuna-delhi,YM-03,ITO Barrage Station,Regulator,28.6272,77.2576,201,203.2,204.2,196.7,199.91
+yamuna-delhi,YM-04,Okhla Barrage Outlet,Outflow Gauge,28.5446,77.3125,195,200.4,201.6,196.7,199.91
+brahmaputra-guwahati,BP-01,Saraighat Bridge Gauge,Primary Gauge,26.1778,91.6685,42,48.68,49.68,2587.21,3310.31
+brahmaputra-guwahati,BP-02,Kachari Ghat (CWC),Hydrology Station,26.1912,91.7418,44,49,50,2587.21,3310.31
+brahmaputra-guwahati,BP-03,Narengi River Monitor,Bank Gauge,26.2082,91.8075,47,49.8,51.1,2587.21,3310.31
+buffalo-bayou-houston,BB-01,Piney Point Bayou Gauge,Upstream Gauge,29.7615,-95.451,26,14.5,16,0,45.77
+buffalo-bayou-houston,BB-02,Shepherd Drive Station,Primary Gauge,29.7618,-95.4095,16,10.2,12.1,0,45.77
+buffalo-bayou-houston,BB-03,Milam St Downtown Bridge,Urban Gauge,29.7628,-95.3662,10,8.5,10.5,0,45.77
+buffalo-bayou-houston,BB-04,Turning Basin Outflow,Tidal Gauge,29.7485,-95.2965,0,4.5,6.2,0,45.77
+danube-vienna,DN-01,Nussdorf Weir Gauge,Weir Control,48.2602,16.3698,162,161.2,163,1673.94,2522.48
+danube-vienna,DN-02,Reichsbrücke Hydro Station,Primary Gauge,48.2279,16.4088,160,159.4,161.2,1673.94,2522.48
+danube-vienna,DN-03,Freudenau Lock Monitor,Hydro Power,48.1778,16.4808,158,156.8,158.6,1673.94,2522.48

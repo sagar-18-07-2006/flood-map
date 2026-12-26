@@ -1,0 +1,21 @@
+basin_id,land_cover,inundated_km2_100yr,share_pct,exposed_assets
+yamuna-delhi,Dense Urban & Residential,47.9,34,"Housing clusters, schools, clinics"
+yamuna-delhi,Floodplain Agriculture,39.44,28,"Seasonal crops, nurseries, irrigation"
+yamuna-delhi,Transport & Rail Corridors,19.72,14,"Arterial bridges, Ring Road ramps"
+yamuna-delhi,Wetlands & Active Channel,22.54,16,"Riparian buffer, sandbars"
+yamuna-delhi,Industrial & Utility Zones,11.27,8,"Substations, water treatment plants"
+brahmaputra-guwahati,Wetlands & Active Channel,57.08,32,"Braided sandbars, riverine islands"
+brahmaputra-guwahati,Floodplain Agriculture,46.37,26,"Paddy fields, smallholdings"
+brahmaputra-guwahati,Dense Urban & Residential,39.24,22,"Riverfront neighborhoods, markets"
+brahmaputra-guwahati,Transport & Port Docks,21.4,12,"Ferry ghats, national highway spurs"
+brahmaputra-guwahati,Industrial & Utility Zones,14.27,8,"Warehouses, fuel depots"
+buffalo-bayou-houston,Dense Urban & Residential,39.78,38,"Suburban subdivisions, mid-rise towers"
+buffalo-bayou-houston,Transport & Highway Network,23.03,22,"Underpasses, bayou bridges, rail"
+buffalo-bayou-houston,Industrial & Port Facilities,18.84,18,"Ship channel terminals, logistics"
+buffalo-bayou-houston,Parkland & Detention Basins,14.66,14,"Bayou greenway, flood parks"
+buffalo-bayou-houston,Commercial Districts,8.38,8,"Retail centers, office basements"
+danube-vienna,Parkland & Flood Channels,33.77,36,"Donauinsel overflow bypass, Lobau"
+danube-vienna,Dense Urban & Residential,22.51,24,Brigittenau & Leopoldstadt blocks
+danube-vienna,Transport & Rail Bridges,16.89,18,"U-Bahn crossings, highway interchanges"
+danube-vienna,Port & Industrial Areas,13.13,14,"Freudenau docks, logistics depots"
+danube-vienna,Agricultural Outskirts,7.5,8,Lowland plots east of Lobau

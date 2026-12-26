@@ -1,0 +1,259 @@
+{
+  "type": "FeatureCollection",
+  "name": "evacuation_shelters",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "yamuna-delhi",
+        "shelter_id": "SH-YM-01",
+        "name": "Civil Lines Relief Camp",
+        "category": "Municipal School",
+        "capacity": 1800,
+        "elevation_m": 225,
+        "dist_to_river_km": 1.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2185,
+          28.6815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "yamuna-delhi",
+        "shelter_id": "SH-YM-02",
+        "name": "Geeta Colony Elevated Stadium",
+        "category": "Sports Complex",
+        "capacity": 2500,
+        "elevation_m": 209,
+        "dist_to_river_km": 1.91
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2745,
+          28.6528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "yamuna-delhi",
+        "shelter_id": "SH-YM-03",
+        "name": "Mayur Vihar Phase 1 Community Hall",
+        "category": "Community Center",
+        "capacity": 1400,
+        "elevation_m": 212,
+        "dist_to_river_km": 2.36
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2952,
+          28.6095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "yamuna-delhi",
+        "shelter_id": "SH-YM-04",
+        "name": "Lajpat Nagar High-Ground Shelter",
+        "category": "Civic Complex",
+        "capacity": 2100,
+        "elevation_m": 217,
+        "dist_to_river_km": 4.43
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.2435,
+          28.5672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "shelter_id": "SH-BP-01",
+        "name": "Cotton University High Block",
+        "category": "University Campus",
+        "capacity": 1600,
+        "elevation_m": 59,
+        "dist_to_river_km": 0.97
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7465,
+          26.1842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "shelter_id": "SH-BP-02",
+        "name": "Dispur Capital Relief Hall",
+        "category": "Government Complex",
+        "capacity": 2800,
+        "elevation_m": 57,
+        "dist_to_river_km": 6.64
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7895,
+          26.1435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "brahmaputra-guwahati",
+        "shelter_id": "SH-BP-03",
+        "name": "North Guwahati Ridge Shelter",
+        "category": "Community Center",
+        "capacity": 1200,
+        "elevation_m": 48,
+        "dist_to_river_km": 2.78
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7215,
+          26.2135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "buffalo-bayou-houston",
+        "shelter_id": "SH-BB-01",
+        "name": "George R. Brown Convention Center",
+        "category": "Convention Hall",
+        "capacity": 4500,
+        "elevation_m": 20,
+        "dist_to_river_km": 1.09
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3578,
+          29.7521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "buffalo-bayou-houston",
+        "shelter_id": "SH-BB-02",
+        "name": "NRG High-Ground Staging",
+        "category": "Arena Complex",
+        "capacity": 3200,
+        "elevation_m": 20,
+        "dist_to_river_km": 5.29
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.4092,
+          29.7135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "buffalo-bayou-houston",
+        "shelter_id": "SH-BB-03",
+        "name": "Heights Community Relief Center",
+        "category": "Community Center",
+        "capacity": 1500,
+        "elevation_m": 21,
+        "dist_to_river_km": 3.47
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -95.3982,
+          29.7928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "shelter_id": "SH-DN-01",
+        "name": "Stadthalle Civic Shelter",
+        "category": "Arena Complex",
+        "capacity": 3600,
+        "elevation_m": 227,
+        "dist_to_river_km": 6.02
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3328,
+          48.2022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "shelter_id": "SH-DN-02",
+        "name": "Austria Center High Terrace",
+        "category": "Convention Hall",
+        "capacity": 2900,
+        "elevation_m": 172,
+        "dist_to_river_km": 1.11
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4165,
+          48.2351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "basin_id": "danube-vienna",
+        "shelter_id": "SH-DN-03",
+        "name": "Donaustadt District Hub",
+        "category": "Civic Center",
+        "capacity": 1800,
+        "elevation_m": 159,
+        "dist_to_river_km": 3.94
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4585,
+          48.2412
+        ]
+      }
+    }
+  ]
+}
